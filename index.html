@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dhikr Beads</title>
+<meta name="theme-color" content="#0a0f24">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Dhikr">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIkRoaWtyIEJlYWRzIiwgInNob3J0X25hbWUiOiAiRGhpa3IiLCAic3RhcnRfdXJsIjogIi4iLCAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwgImJhY2tncm91bmRfY29sb3IiOiAiIzBhMGYyNCIsICJ0aGVtZV9jb2xvciI6ICIjMGEwZjI0IiwgImljb25zIjogW3sic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBZ0FBQUFJQUNBSUFBQUI3R2tPdEFBQVVRa2xFUVZSNFh1M2QyN0psVjEwSDRMV3NkZUdGcEE5Sko1M1FrT0NsV25JRzhVaElVQUVOSUFpRUYxQkF2VFFTcjAwUkwxVVNmUUVJU0FUaVdTRVVXbG9lUVo4QUFpS0NCdEk4Z1JWMnF1bmVuZDY5ZTY5eC9uM2ZkZTl4bVBNL3gyK05PZWZxdGYzK0gvakJEUUI1dmk5dnlnQThTd0FBaEJJQUFLRUVBRUFvQVFBUVNnQUFoQklBQUtFRUFFQW9BUUFRU2dBQWhOcHROdHZRcVFOa3N3TUFDQ1VBQUVJSkFJQlFBZ0FnbEFBQUNDVUFBRUx0dkFRS2tNa09BQ0NVQUFBSTVadkFBS0hzQUFCQ0NRQ0FVQUlBSUpRQUFBaTE4NzlCQTJTeUF3QUlKUUFBUWdrQWdGQUNBQ0NVYndJRGhMSURBQWdsQUFCQ0NRQ0FVSDRRQmlDVUhRQkFLQUVBRUVvQUFJUVNBQUNoQkFCQUtOOEVCZ2hsQndBUVNnQUFoQklBQUtFRUFFQW9BUUFRU2dBQWhCSUFBS0VFQUVBb0FRQVFTZ0FBaE5wdHQ5dlFxUU5rc3dNQUNDVUFBRUlKQUlCUUFnQWdsQUFBQ0NVQUFFSUpBSUJRQWdBZ2xBQUFDT1ZINFFGQzJRRUFoQklBQUtFRUFFQW9BUUFRU2dBQWhCSUFBS0YyZmc0R0lKTWRBRUFvQVFBUXlqZUJBVUxaQVFDRUVnQUFvUVFBUUNnQkFCQnF0L0ZGQUlCSWRnQUFvUVFBUUNnQkFCQktBQUNFOGsxZ2dGQjJBQUNoQkFCQUtBRUFFTW9Qd2dDRXNnTUFDQ1VBQUVMdFF1ZE5xdTk4NE9ZanBuN1RoNTlPUFRBazJyN2cxQThsenBzd1I2LzdWNU1FSkJBQXJPeEcxMzFKUUJUUEFGalcvcXYvWmxPbUVSalQ5Z1duZm5qTWtjR0pmZWNEWjAvOHQ5ZHkwNGUvVmJ4TjZNc09nTlhVV1AyL3V4VW9IeXJRbHdCZ0tWV1g2YXFOUTNzQ2dIVTBXS0FiZEFITkNBQVcwV3hwYnRZUjFDWUFXRUhqUmJseGQxQ0pBR0I2WFpiakxwMUNXUUtBdVhWY2lEdDJEVVVJQUlCUUFvQ0pkZjhNM24wQXNJL2RkcnZkNSs4aG5DdUllZGtCTUt1TDd6OHp3dEFIR1FhY2dBQUFDQ1VBQUVJSkFJQlEyNXRPLzBqbzFMbWVpMC9jZDYxL2N1cStKNjczMTNXTmR1ZjkxQ1Bmcmp2aDZ4bjVaREVzdnduTUZZNVlSeTUzK1QvckhnYXhuQ3oySkFCNHpqRlhrNnNkL0tFWWFNbkpvZ2dCd01sWGs2djNCR0tndGhNdi9VNFdWL01RT0YyUkJlV1NzcTF4U05uRFc3WTFaclRiYkh3VE9OZkZKMzZ4K09RdlBuSGZxZnYrdEhpenc2dCtIVGxaRk9jV1VLZ2FxOGxsKzRCbmN5VXlCcXB3c3FqRUxhQkVWUmVVUXpIQW5wd3M2aEVBQUtFRVFKdzJueWdQMU92cjFDUFBqSFBtNmcybTNnRzhXc3UrR0lRQXlOTCtJbS9mNHpMYUg3cjJQZEtYQUFqUzYvTHUxZS9VZWgyMFh2M1N4YTc2eTJ1dytydkdpMTFFaTAySEk5Z0JwSGltd2l2L3gxZWo5OU5qUEFhb01Zd2FoK3Y0K3ZaT1N3SUFJTlQyMU9rZkRaMTZrbWVlK0lVUnBudjZ2ajhyUG94bjNuK3FlSnZIZC9xUmk4Zi94OGUwOE1saU5IWUFBS0VFQUhPcjhSbjhtRHAyRFVVSUFLYlhaU0h1MGltVUpRRFdOOGc5NWMybTRrZ2FMOGYxdWtzNFdZeGo1NlZmbXFyMmt2bnBSeTgrODc0V0Q0UlBQM3F4M2l6R1V1MWtNUWc3QU5ieDdOSmNXWU11b0JrQndGS3FMdEJWRzRmMkJBQ3JxYlJNVjJvV092S0xZQ3pvWUxFdTlVakEwcytxN0FCWVZwR0Z1MGdqTUNZL0NrOWpUZDhzT2Yzb2R3Nm05OHo3YnJxaGVWNzZ3OVgvSjlPak5UMVp0T2NXRUJHT21RU1hyZnV3dnUycE15OWRmNWJ4bnZuMFcwWTRCcWZmK3VjakRHTndUaGJOK0VFWTJuRkRZU0pPVmdJUGdRRkNDUUNBVUFJZ3dwa0JicjZQTUlZcGpIQ2dSaGdERFFnQWdGQUNJRVhmejNSOWU1OU8zOFBWdDNkYUVnQUFvYmFuejd3c2RPcVJ2djNwTjdlZjk1bTMva1g3VGhmZ1pGR2JIVUNXOW10eCt4NlgwZjdRdGUrUnZnUkFuSllYZWN1K2x0VHlBTGJzaTBFSUFJQlFBaUJSbTg5NmJYcFpYcHZEMktZWFJ1TWhjTFJLanhtdEpqVTRXUlJuQnhDdHhrcGRvMDAybXlvSDFza0tKd0RTbFYwQ3lyYkdJV1VQYjluV21KRmJRRHhuenpzTVZwT1duQ3lLRUFCYzRRUXJpNlcvRnllTFBXM1BuSDM1bmsyd3FtOTk2azNYbXRyWnQvM2xxck9lbEpQRkNRZ0FnRkFlQWdPRUVnQUFvUVFBUUNnQkFCQktBQUNFMm9YT2V3eGUzU09FVWgrVDEwQmJPK0pLdUJZdjNUTWpwVDQrQWRET0NhNkh5NGtCWnFIVVo3RTljL1lWczR4MVh0LzYxTStYR3Z6WnQvMVZxYWFnT0tVK0Z3K0JxeXQ0U1d3MmhWdURncFQ2ZEFSQVhXVXZpUU0xMm9ROTFTakxHbTF5T2JlQWFtbFF1MjRITVFLbFBpODdnQ29hWEJLMkFveEFxVTlOQUFDRUVnRGx0ZmxNZEtCbFgzQkl5L0pyMlZlTzdWbXZnUmIxZExrM1BvL3ZadStHMHB4U1g0QWRRRWxkTG9uTnBsdS94RkxxYXhBQUFLRUVRREc5UGhNZDZOczdVZm9XVzkvZUY3UGJiTGFMVFNtWVUwa0lwVjZHSFVBWlQzL3E1OG8wdEljUnhzRHlSaWl6RWNhd0JnRUFFRW9BQUlRU0FBQ2h0bWR2Zm1YbzFNdDUrcFA5SHdCY2N2UGIvN3Jjek9BS1NuMHhkZ0FBb1FRQVFDZ0JBQkJLQUFDRThrM2c5ZmlTSkNHVStyN3NBQUJDQ1FDQVVEdWJxTVU0b1lSUTZ2dXpBeWpnbHJmL1RZRldTaGhuSkN4cG5BSWJaeVJURXdBQW9RUUFRQ2dCQUJCS0FKUXh3aDNKRWNiQThrWW9zeEhHc0FZQkFCQnFlL1BOcnc2ZGVnWC85OGszVm1qMVdHNTUrOThlNjk5QkNVcDlEWFlBQUtFRVFFbTlQb2IzNnBkWXZVcXVWNytyRWdDRnRTL1E5ajNDWnRPaDhKUjZjUUtndkpabDJySXZPS1JsK2JYc0s0Y0FBQWdsQUtwbzgybWxUUzl3aERaRjJLYVhRRjREcmF2UzIzS3VCMGFqMUdka0IxQlhqWlc2UnB1d3B4cGxXYU5OTGljQXFpdGJ4R1ZiZzRMS0ZtZloxbmhlMjF0dWVZMUQwOGIvL3NtOSszUjA3cGMrczgrZlF6TktmUllDb0xVVFhCdVdmbWFrMU1jbkFIbzY0Z3F4NkxNU3BUNG1BUUFReWtOZ2dGQUNBQ0NVQUFBSUpRQUFRZ2tBZ0ZBQ0FDQ1VBQUFJdGR0c3RxRlRCOGkyeTU0K1dYNzdjMzkwM1FuL3p0Mi9jdDEvQTJ2WTNuTExhOWVZQ1Z6dE9DdiswZVFCQ3hNQUxHai9kZjlxa29EMUNBQ1dVbVBwdjV3WVlDVUNnRVhVWHZyRkFPdlpudk1NZ01rOWVJeEh1elU4NUhFeGsvTTlBT2JXYS9YZmJIcDJEVVhZQVRDcmprdi9JYllDVE1vT2dDbU5zL3JiQ2pDdjdibGJmbXplMFpQcHdjLzk0WUFUZitqdVh4MXdWSEFFT3dBbU0rYnEvOTE5d0lpeEJBS0FSUXkreUE0K1BEakVEb0JwVExHOFRqRklPQ0FBbU1ORUMrdEVReVhjOXR3NUQ0RVozWU5Qem5kNy9hRTNlQ2JNNkFSQUFkOTgvQTNYYXVYV2R6eFpvSU5zTTY3K0IyVEEvbHhjVlFtQUV6cWlMb1ZCUWZPdS9qTGd4RnhjemZoQm1CdDJndW84Y1BDSDlnUndMUzZ1eHV3QWJzQ0pxL05xWXVBNFp2LzRieE53ZkM2dUxyYm56cjJ1UzhmVCtlYmpkNWNkODYzditGelpCaGZ6NEpPUExqT2poOTd3dm1YbVVvT0xxeGV2Z1I1TDhRTDk3aDJod29rQ002cHhJZFJvYzBrQzRQcnFGVk85bG1lMzBzZi9aLytYaUlWMk0yWFZ1d1RxdGJ5UzNYYWwyVlR3amNxZjA3LzUrTjIzdVJjVXdJVjJOUmRYZDNZQVI2bGRvQWZhOURLUkQ2NzRlWG5KU2UyalRkbTM2V1ZlQXVDYVdwWk95NzZndTVZRjM3S3Y2UWlBNTllK2FOcjNPS2FGUHlrdlBMVWIwcjdVMi9jNEN3RUFFRW9BUEk5ZW54ZDY5UXZOOUNyeVh2ME9UZ0FjMXJkUSt2YmUzZkkzU1phZjROSDZsbmZmM3NlMDIzZy9iVGplR0Z5Yjg5dVJnMzhGT3dDQVVBTGdDdDk0L1BYZEMyR0VNVUJ4SXhUMkNHTVlpZ0FBQ0NVQUdNVUhuM3hrbEtIVUZESk5waUFBdm1lYzdlRTRJNEVpeGlucGNVWXlBZ0VBRUVvQUFJUVNBQUNoQkFCQXFOMTI2NnR4STNKZUZ1Yms5dVg0WDJJSEFCQktBQUNFRWdBQW9RUUFRQ2dCOEQzbjMvbjVRYXBnbkpGQUVlT1U5RGdqR1lFQVlCUWZ1dWNEb3d5bHBwQnBNZ1VCQUJCS0FGeGhoTzNoQ0dPQTRrWW83QkhHTUJRQkFCQktBQUNFMnQ1MjYwK0dUdjNhL3VjVFA5M3JtSngvNTkvMTZub1F2L1haUHhoa0pEVjg2SjVmcTlIc1JGeGNRN0VEZUI2OVZ1RmUvVUl6dllxOFY3K0RFd0FBb1FUQTgydi9lYUY5ajJOYStDYkp3bE83SWUxTHZYMlBzeEFBMTlTeWFGcjJCZDIxTFBpV2ZVMUhBQnlsVGVtMDZXVWlTMzVTWG5KUysyaFQ5bTE2bVpjQXVJN2FCVlM3ZlJoVzdlS3YzZjRDdHVlOUJub01YNi96WXVqdDhTOTlIdUdCaGQ0SGZUais3YzhqdUxnNnNnTTRsaG9yZFkwMllUbzFMb1FhYlM1SkFCeFgyWklxMjlxU2x2blV2TXhFNmlsN09aUnRiVzNiODdmKzFOb3pMTzdybjlqcmlOMyt6cjh2UHFTRlBmRFozNTk2ZGcvZjgrdFRqNzh4RjFkanU4YjlMZUJnQlQ5QnBWcjY0V2d1cnNic0FBbzRJZ3dzK3Z1YmR4UGc0Ly8rWEZ4VkNRQW1NR01HV1AwWm40ZkFUR0M2eFhTNkFaTnBlLzYydlI1cFFqTVBmR2FPQjhJUDMrdkJMM093QTJBYVV5eXNVd3dTRGdnQVpqTDQ4anI0OE9BUUFjQmtobDFraHgwWVhJc0FZRDRETHJVRERnbXVhM3YrdG02L2Z3djdlT0F6djdmUG54ZjA4TDIvVWJBMWFFWUFNTGUrTVdEcFoycHVBVEczamt0d3g2NmhDRHNBRnRGeUsyRHBadzNiMnowRFlDRy9XZm5Cd08rNjNjOUNCQUFMcWhFRGxuN1dJd0JZMmY1SllOMW5ZUUtBSU1mSkF5cytPUVFBUUNpdmdRS0UybTAyMjlDcEEyU3pBd0FJSlFBQVFna0FnRkFDQUNDVUFBQUlKUUFBUXUxQzV6MkcvLzdqbjdqV1FPNzQ1WDhZWTR4UWdGSWYwL2IyMjM1bXpKR3Q2b2dyUVJpd0VxVStQZ0hRemdtdWg4dlpFekFMcFQ0TEFkRENudGVER0dBV1NuMHUyenZPdjM2dUVVL25heC8vOGJKamZ1RzcvckZzZzFDRVVwK090NERxS241SmJEWlYyb1E5S2ZVWjJRSFVVdU42T01SV2dCRW85WG5aQVZUUjRKS3dGV0FFU24xcUFnQWdsQUFvcjgxbm9nTXQrNEpEV3BaZnk3NXlDSURDMnBkcCt4Nmh5NGNQcFY2Y0FDaXBWNEgyNnBkWXZVcXVWNytyRWdBQW9RUkFNWDAvbS9UdG5TaDlpNjF2NzR2eG8vQXIyYTQwR2JnMnBWNkdIVUFaWC92NDY4bzB0SWNSeHNEeVJpaXpFY2F3QmdFQUVFb0FBSVFTQUFDaEJFQUI0OXlSSEdja0xHbWNBaHRuSkZNVEFBQ2hkbDZuV293VFNnaWx2ajg3QUlCUUFnQWdsRzhDcjhmT21CQktmVjkyQUFDaEJBQkFLQUVBRUVvQUZIRGhYZjlVb0pVU3hoa0pTeHFud01ZWnlkUjJucU1zeFZNeFFpajFFdXdBQUVJSkFJQlFBcUNNQysvdS94aGdoREd3dkJIS2JJUXhyRUVBQUlUYXZ2RDJlMEtuWHNGL2ZleTFGVm85bGd2di91ZGovVHNvUWFtdndRNEFJSlFBS0tuWHgvQmUvUktyVjhuMTZuZFZBcUN3OWdYYXZrZlliRG9VbmxJdmJudkJNNEFLdnRycVljQ0wzUHFuSzZVK05Uc0FnRkFDb0lvMkg4emI5QUpIYUZPRWJYb0o1QlpRWFpVMnlLNEhScVBVWjJRSFVGZU5sYnBHbTdDbkdtVlpvMDB1SndDcUsxdkVaVnVEZ3NvV1o5bldlRjV1QWJXejV4N1o5Y0FzbFBvc3RoZHV2M2VXc2E3aHF4OTd6WTFPNUVYdi9wY2IvUlBvVHFtUFR3RDBkTVFWWXRGbkpVcDlUQUlBSUpTSHdBQ2hCQUJBS0FFQUVFb0FBSVFTQUFDaGRxSHo1aGk4dWpjUko0c1Q4Qm9vVi9EbG5ZazRXZXhwKzZJNzNyaG5FNnpoSzQrOWVwK0p2UGc5LzdyUG4zTkRuQ3lLRUFEc3U1cGNUZ3pVdHVmUzcyUnhPUStCMHhWY1VEWkZzNFNyT1ZtVUpRQ2lsVjFRRHRSb2swb0gxc2tLNXhaUXFBWlh2dHRCcFRoWlZHSUhrS2pCZ2xMcEUyc2dKNHQ2QkFCQUtBRVFwODBueWdNdCsxcFN5d1BZc2k4R0lRQ3l0TC9JMi9lNGpQYUhybjJQOUNVQWd2UzZ2SHYxTzdWZUI2MVh2M1N4MjJ5MlhUb21qREtiaUpPVndnNGd4VmNlZTFYSHFmYnRmVHA5RDFmZjNtbEpBQUNFRWdBUlJ2aE1OOElZcGpEQ2dScGhERFFnQUFCQ0NRQ0FVQUlBSU5UMnhYZjhiT2pVWXp6VjlmMmZRKzU4ejcvMVBmQkhINDNCaDlkWTk2TkJiWDRUbUFqSFRNRkwvOHphUndJQndNcU91ZTVmVFJLUXdEZUJhYXpkdDB5ZmV1eVYrOC90cWNkZWRlZDcvbjMvZHViVTdtVFJoUjBBQ3lxeTlGOXkwRnB3RExBc2J3R3htcktyLzZFWWdKVUlBSlpTYWZVL1VMVnhhRThBc0k0R0MzU0RMcUNabmNjOE5GWHRzZUpUSHkzd3lQYzRubnJzbFhmZW4vRll1TnJKWWhCMkFPc2JaN1dxTjVKbXEvOXo5NEtxaFUyOVEzU2p4aGtKOVFnQXBsZHZPVDVDbDA2aExBSEEzRG91eEIyN2hpSUVBRUFvQVJCaGhQdTVOY2JRL1RONGpRSFVPRkEzYW9ReDBJRC9Db0ptVm4yblpNbDVMVGtwRHJNRFNISG4vVi9vT05VYXZULzEwVmQwbk5FbE5ZWlI0M0FkWDkvZWFVa0FBSVRhMmVubHVPditMM3k1eDZmbXUrNy93dHBsVm1OMlRoWU4yQUZrdWF2NWphRDJQUzZqL2FGcjN5TjlDWUE0TFMveWVuMTEyY3BjUzczQjFEdUFWMnZaRjRNUUFBQ2hCRUNpTnAvMTJ2U3l2RGFIc1UwdmpNWXZnb1U2dU9BcjNidXdtcFRsWkZHSkhVQzBHaXQxalRiWmJLb2NXQ2Nybkc4Q3A3dnIvaTkrK2FNdkwzVVU3cnIvaTVzcWIwV09yOGE3b0ljNVdaVGxGaEFIcS9abXp4ZzRhSVRhbkN3S0VnQTg1OFFyaTZXL1BTZUxJZ1FBVjdoOE5UOWlUMkRSSDRHVHhaNjJkNzd3VFhzMkFWM3NlYytxSUhISXBMd0ZCQkJLQUFDRUVnQUFvUVFBc3hya3p2c2d3NEFURUFBQW9iWjNYWGh6Nk5SWndwYys4cktPODNqSmUvK2pZKyt3SnpzQWdGQUNnTGwxL0F6ZXNXc29RZ0F3dlM0TGNaZE9vU3dCd0FvYUw4ZU51NE5LQkFDTGFMWW9OK3NJYWhNQXJLUEIwdHlnQzJoR0FMQ1VxZ3QwMWNhaFBRSEFhaW90MDVXYWhZNThFWXhsbGZxT21LV2ZWVzN2dXZDV1ZlY0dYL3JJUy9jOENDOTU3My91MlFJTVN3QVE0VWFUd0xwUEFnRkFscU9Ud0xwUEZBRUFFTXBiUUFDaEJBQkFLQUVBRUdxM0RaMDRRRG83QUlCUUFnQWdsQUFBQ0xYYmJEd0ZBRWhrQndBUVNnQUFoQklBQUtFRUFFQ29uV2ZBQUpuc0FBQkNDUUNBVUFJQUlKUUFBQWpsbThBQW9ld0FBRUlKQUlCUWZoQUdJSlFkQUVBb0FRQVFTZ0FBaEJJQUFLRUVBRUFvQVFBUXlqZUJBVUxaQVFDRUVnQUFvUVFBUUNnQkFCQktBQUNFRWdBQW9RUUFRQ2dCQUJCS0FBQ0UybTIzMjlDcEEyU3pBd0FJSlFBQVFna0FnRkFDQUNDVUFBQUlKUUFBUWdrQWdGQUNBQ0NVQUFBSUpRQUFRdmxSZUlCUWRnQUFvUVFBUUNnQkFCQktBQUNFRWdBQW9YWitEZ1lna3gwQVFDZ0JBQkJLQUFDRThrMWdnRkIyQUFDaEJBQkFLQUVBRUVvQUFJVGFiWHdURENDU0hRQkFLQUVBRUVvQUFJUVNBQUNoZkJNWUlKUWRBRUFvQVFBUXlnL0NBSVN5QXdBSUpRQUFRZ2tBZ0ZBQ0FDQ1VBQUFJSlFBQVF2a21NRUFvT3dDQVVBSUFJSlFBQUFnbEFBQkNDUUNBVUFJQUlKUUFBQWdsQUFCQ0NRQ0FVUDhQc3FYVmpYOHBKYm9BQUFBQVNVVk9SSzVDWUlJPSIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55In1dfQ==">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Layout: one full-screen scene per dhikr with a live bead chain; three tabs (Count, Library, Today). Single night-sky world. */
+:root{
+  --night:#0a0e1c;
+  --ink:#f1f2f8;
+  --muted:#a4acc4;
+  --orange:#ff7a3d;
+  --teal:#8fd3d0;
+  --gold:#ffd166;
+  --card:rgba(255,255,255,.06);
+  --line:rgba(255,255,255,.12);
+  --ar:'Amiri','Noto Naskh Arabic','Geeza Pro',serif;
+  --body:'DM Sans',system-ui,-apple-system,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;background:var(--night);color:var(--ink);font-family:var(--body);overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+#app{height:100%;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
+main{flex:1;min-height:0;position:relative}
+.view{position:absolute;inset:0;display:none}
+.view.on{display:block}
+
+/* counter */
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+#fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
+.scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,20,.62) 0%,rgba(5,8,20,.2) 38%,rgba(5,8,20,.14) 60%,rgba(5,8,20,.62) 100%);pointer-events:none}
+.cwrap{position:absolute;inset:0;display:flex;flex-direction:column;padding:12px 18px 14px;touch-action:manipulation}
+.top{display:flex;align-items:center;gap:6px}
+.ic{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:rgba(10,14,28,.45);display:grid;place-items:center;backdrop-filter:blur(6px);flex:none;padding:0}
+.ic.off{opacity:.45}
+.ic.on{color:#ff7a3d;border-color:rgba(255,122,61,.6)}
+.pill{flex:1;min-width:0;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:9px 10px;border-radius:99px;background:rgba(10,14,28,.5);border:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--orange);margin-right:8px;vertical-align:1px}
+.xp{display:flex;align-items:center;gap:10px;margin-top:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:#e1e5f2;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.xpbar{flex:1;height:6px;border-radius:9px;background:rgba(255,255,255,.2);overflow:hidden}
+.xpbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffc27a,#ff7a3d);border-radius:9px;transition:width .35s ease}
+.text{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px 0;gap:9px}
+.ar{font-family:var(--ar);font-size:clamp(34px,10vw,48px);line-height:1.7;direction:rtl;text-shadow:0 2px 14px rgba(0,0,0,.55);margin:0}
+.ar.long{font-size:clamp(24px,6.6vw,32px);line-height:1.8}
+.dot{width:5px;height:5px;border-radius:50%;background:var(--orange)}
+.lat{font-weight:700;font-size:clamp(19px,5.6vw,24px);line-height:1.25;max-width:24ch;text-shadow:0 2px 12px rgba(0,0,0,.65);margin:0}
+.lat.long{font-size:15px;font-weight:500;max-width:36ch}
+.en{font-size:13px;color:#dde1ef;max-width:38ch;line-height:1.45;text-shadow:0 1px 8px rgba(0,0,0,.6);margin:0}
+.src{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin:0}
+.for{font-size:12px;color:#f3d9c6;margin:0;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.beads{height:clamp(110px,18vh,150px);margin:0 -18px}
+.beads svg{width:100%;height:100%;display:block;overflow:visible}
+.ringbox{align-self:center;position:relative;width:104px;height:104px;margin-top:-4px}
+.ringbox svg{width:100%;height:100%;transform:rotate(-90deg)}
+#arc{transition:stroke-dashoffset .25s ease,stroke .3s}
+.ringnum{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font-variant-numeric:tabular-nums}
+.ringnum b{font-size:34px;line-height:1;display:block}
+.ringnum b.pop{animation:pop .24s ease-out}
+.ringnum span{font-size:11px;color:var(--muted);margin-top:2px;display:block}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.3)}100%{transform:scale(1)}}
+.hint{text-align:center;font-size:12px;color:#c9cee0;margin:6px 0 0;opacity:.85;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.plus{position:absolute;pointer-events:none;font-weight:700;color:var(--orange);font-size:18px;animation:up .85s ease-out forwards;text-shadow:0 1px 6px rgba(0,0,0,.7);z-index:5;white-space:nowrap}
+.plus.big{color:var(--gold);font-size:22px}
+@keyframes up{from{opacity:1;transform:translateY(0)}to{opacity:0;transform:translateY(-54px)}}
+.toast{position:absolute;left:50%;top:60px;transform:translate(-50%,-16px);opacity:0;background:rgba(12,16,32,.96);border:1px solid var(--orange);border-radius:14px;padding:10px 16px;text-align:center;z-index:6;pointer-events:none;transition:opacity .3s,transform .3s;max-width:86%}
+.toast b{display:block;font-size:15px}
+.toast span{font-size:12px;color:var(--muted)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:78%;overflow:auto;padding:20px 20px 22px;background:rgba(12,16,32,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);border-radius:20px 20px 0 0;display:none;z-index:7}
+.sheet.on{display:block;animation:rise .25s ease-out}
+@keyframes rise{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+.sheet h3{margin:0 0 4px;font-size:20px}
+.sheet p{margin:0 0 14px;color:var(--muted);font-size:14px;line-height:1.5}
+.sheet .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin:14px 0 4px}
+.sheet .v{font-size:14.5px;line-height:1.5;margin:0 0 4px;color:var(--ink)}
+.sheet.done{text-align:center}
+.lvrow{display:flex;align-items:center;gap:10px;margin:0 0 16px;font-family:var(--mono);font-size:11px;letter-spacing:.08em}
+.row{display:flex;gap:8px;margin-top:14px}
+.btn{flex:1;padding:13px 10px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:500;font-size:14px}
+.btn.main{background:var(--orange);border-color:var(--orange);color:#1a0d05;font-weight:700}
+
+/* pages */
+.page{height:100%;overflow:auto;padding:18px 18px 24px;background:radial-gradient(120% 60% at 50% 0%,#1a2144 0%,var(--night) 60%)}
+.page h1{font-size:26px;margin:4px 0 2px;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:14px;margin:0 0 16px}
+.search{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:15px}
+.chips{display:flex;gap:8px;margin:12px 0 14px;overflow-x:auto;padding-bottom:2px}
+.chip{padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:none;font-size:13px;white-space:nowrap}
+.chip.on{background:var(--ink);color:var(--night);border-color:var(--ink);font-weight:700}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{display:flex;flex-direction:column;gap:7px;padding:14px;border-radius:16px;border:1px solid var(--line);background:var(--card);text-align:left;width:100%}
+.item .meta{display:flex;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--orange)}
+.item .meta em{font-style:normal;color:var(--muted);flex:none}
+.item .a{font-family:var(--ar);font-size:24px;line-height:1.7;direction:rtl;text-align:right;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.item .l{font-weight:700;font-size:16px;line-height:1.3}
+.item .e{font-size:13px;color:var(--muted);line-height:1.4}
+.item .f{font-size:13px;line-height:1.45;padding-top:8px;border-top:1px solid var(--line)}
+.item .f b{color:var(--teal);font-weight:500}
+.empty{color:var(--muted);text-align:center;padding:30px 0;font-size:14px}
+
+.lvcard{padding:16px;border-radius:18px;border:1px solid rgba(255,122,61,.5);background:linear-gradient(135deg,rgba(255,122,61,.18),rgba(255,122,61,.04));margin-bottom:12px}
+.lvcard .t{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.lvcard .t b{font-size:22px}
+.lvcard .t span{font-size:13px;color:var(--muted)}
+.lvcard .xpbar{height:9px}
+.lvcard small{display:block;margin-top:8px;font-size:12px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:6px}
+.stat{padding:14px 8px;border-radius:16px;border:1px solid var(--line);background:var(--card);text-align:center}
+.stat b{display:block;font-size:26px;font-variant-numeric:tabular-nums}
+.stat span{font-size:11px;color:var(--muted)}
+.h2{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
+.goal{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);width:100%;text-align:left;margin-bottom:8px}
+.goal .n{font-size:15px;font-weight:500}
+.goal .c{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.goal.done{border-color:rgba(143,211,208,.5)}
+.goal.done .c{color:var(--teal);font-weight:700}
+.bar{grid-column:1/-1;height:6px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--orange);border-radius:9px}
+.goal.done .bar i{background:var(--teal)}
+.badges{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.badge{padding:12px;border-radius:14px;border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column;gap:3px}
+.badge b{font-size:14px}
+.badge span{font-size:12px;color:var(--muted);line-height:1.35}
+.badge em{font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+.badge.lock{opacity:.5}
+.badge.got{border-color:rgba(255,122,61,.6);background:rgba(255,122,61,.08)}
+.week{display:flex;align-items:flex-end;gap:8px;height:100px}
+.week div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:100%;font-size:11px;color:var(--muted)}
+.week i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:var(--orange);min-height:3px}
+.week .z i{background:rgba(255,255,255,.14)}
+.note{font-size:13px;color:var(--muted);line-height:1.5;margin-top:18px}
+
+.plist{display:flex;flex-direction:column;gap:12px}
+.pcard{padding:16px;border-radius:18px;border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column;gap:10px}
+.pcard.done{border-color:rgba(143,211,208,.55)}
+.ph{display:flex;justify-content:space-between;align-items:baseline}
+.ph b{font-size:22px}
+.ph span{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.pcard.done .ph span{color:var(--teal)}
+.psub{margin:0;font-size:14px;color:var(--ink)}
+.steps{display:flex;flex-wrap:wrap;gap:6px}
+.steps span{font-size:12px;padding:4px 9px;border-radius:99px;background:rgba(255,255,255,.07);color:#d4d8e8}
+.pnote{margin:0;font-size:12.5px;line-height:1.5;color:var(--muted)}
+.pcard .btn{flex:none;width:100%}
+.prow{display:flex;gap:8px;flex-wrap:wrap}
+.pp{padding:8px 14px;border-radius:99px;border:1px solid var(--line);font-size:13px;color:var(--muted)}
+.pp.done{background:rgba(143,211,208,.15);border-color:var(--teal);color:var(--teal);font-weight:700}
+.seg{display:flex;padding:4px;border-radius:14px;background:var(--card);border:1px solid var(--line);margin-bottom:14px}
+.seg button{flex:1;padding:10px;border:0;border-radius:10px;background:none;font-size:14px;color:var(--muted)}
+.seg button.on{background:var(--ink);color:var(--night);font-weight:700}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative;overflow:hidden;min-height:92px;border-radius:16px;border:1px solid var(--line);padding:14px;font-weight:700;font-size:15px;line-height:1.25;display:flex;align-items:flex-end;text-align:left;color:#fff;background:var(--card)}
+.tile canvas{position:absolute;inset:0;width:100%;height:100%}
+.tile:not(.f)::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,20,.15),rgba(5,8,20,.72))}
+.tile span{position:relative;z-index:1}
+.tile.f{align-items:center;justify-content:center;text-align:center;min-height:72px;background:linear-gradient(135deg,hsla(var(--h),40%,42%,.4),hsla(var(--h),40%,28%,.18));border-color:hsla(var(--h),45%,62%,.4)}
+.back{background:none;border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:13px;color:var(--muted);margin-bottom:10px}
+.ft{font-size:22px;margin:0 0 12px}
+.help{padding:14px;border-radius:14px;border:1px solid rgba(143,211,208,.5);background:rgba(143,211,208,.1);margin-bottom:14px;font-size:14px;line-height:1.55}
+.item{cursor:pointer}
+.mr{display:flex;align-items:center;gap:10px}
+.heart{background:none;border:0;padding:2px;color:var(--muted);display:grid;place-items:center}
+.heart.on{color:var(--orange)}
+.score{padding:16px;border-radius:18px;border:1px solid var(--line);background:var(--card);margin-bottom:12px}
+.score .t{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
+.score .t b{font-size:40px;font-variant-numeric:tabular-nums}
+.score .t span{font-size:13px;color:var(--muted)}
+.sb{display:grid;grid-template-columns:100px 1fr 42px;gap:10px;align-items:center;font-size:13px;color:var(--muted);margin-bottom:8px}
+.sb .bar{grid-column:auto}
+.sb em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
+.strk{font-size:13px;color:var(--muted);margin:10px 2px 0;display:flex;justify-content:space-between;align-items:center}
+.strk b{color:var(--ink)}
+.fz{display:inline-flex;align-items:center;gap:6px;color:var(--teal)}
+nav{display:flex;border-top:1px solid var(--line);background:#080b17;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;background:none;border:0;padding:10px 0 9px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--muted)}
+nav button.on{color:var(--orange)}
+@media (prefers-reduced-motion:reduce){.plus,.sheet.on,.ringnum b.pop{animation:none}.toast,#arc,.xpbar i{transition:none}}
+</style>
+</head>
+<body>
+<div id="app">
+<main>
+  <section id="v-count" class="view on" aria-label="Counter">
+    <canvas id="scene"></canvas><div class="scrim"></div>
+    <div class="cwrap" id="cwrap">
+      <div class="top">
+        <button class="ic" id="prev" aria-label="Previous dhikr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <span class="pill" id="pill"></span>
+        <button class="ic" id="next" aria-label="Next dhikr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+        <button class="ic" id="snd" aria-label="Sound on or off"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 010 7M19 6a8.5 8.5 0 010 12"/></svg></button>
+        <button class="ic" id="fav" aria-label="Favorite"></button>
+        <button class="ic" id="info" aria-label="About this dhikr"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+      </div>
+      <div class="xp"><span id="lv">Lv 1</span><div class="xpbar"><i id="xpfill"></i></div><span id="xpn">0 XP</span></div>
+      <div class="text" id="text"></div>
+      <div class="beads">
+        <svg id="beads" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <defs>
+            <radialGradient id="gb" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#d9f4f1"/><stop offset=".55" stop-color="#8fd3d0"/><stop offset="1" stop-color="#3d8a92"/></radialGradient>
+            <radialGradient id="go" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffc4a0"/><stop offset=".5" stop-color="#ff7a3d"/><stop offset="1" stop-color="#c2410c"/></radialGradient>
+            <radialGradient id="gl"><stop offset="0" stop-color="#ff7a3d" stop-opacity=".6"/><stop offset="1" stop-color="#ff7a3d" stop-opacity="0"/></radialGradient>
+          </defs>
+          <g id="chain"></g>
+          <circle id="glow" cx="200" cy="112" r="34" fill="url(#gl)"/>
+          <path d="M200 124 L200 142" stroke="#ff7a3d" stroke-width="3" stroke-linecap="round"/>
+          <path d="M193 142 H207 L205 152 H195 Z" fill="#e8622a"/>
+          <circle id="act" cx="200" cy="112" r="13" fill="url(#go)"/>
+        </svg>
+      </div>
+      <div class="ringbox" id="ringbox">
+        <svg viewBox="0 0 104 104"><circle cx="52" cy="52" r="44" fill="rgba(10,14,28,.55)" stroke="rgba(255,255,255,.14)" stroke-width="6"/><circle id="arc" cx="52" cy="52" r="44" fill="none" stroke="#ff7a3d" stroke-width="6" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="276.46"/></svg>
+        <div class="ringnum"><b id="cnt">0</b><span id="tgt"></span></div>
+      </div>
+      <p class="hint">Tap anywhere to count</p>
+    </div>
+    <canvas id="fx"></canvas>
+    <div class="toast" id="toast"></div>
+    <div class="sheet" id="sheet" role="dialog" aria-live="polite"></div>
+  </section>
+
+  <section id="v-pray" class="view"><div class="page">
+    <h1>Prayers</h1><p class="sub">Pick a prayer and go through its dhikr step by step. This app does not show prayer times, use your usual prayer app for those.</p>
+    <div id="plist" class="plist"></div>
+  </div></section>
+
+  <section id="v-find" class="view"><div class="page">
+    <h1>Find a dua</h1><p class="sub">Start from how you feel or what you are doing.</p>
+    <div class="seg" id="seg"><button data-s="feel" class="on">Feelings</button><button data-s="sit">Situations</button></div>
+    <div id="findbody"></div>
+  </div></section>
+
+  <section id="v-lib" class="view"><div class="page">
+    <h1>Library</h1><p class="sub">Tap one to start counting. Each one says what it is good for and when to say it.</p>
+    <input class="search" id="q" type="search" placeholder="Search by name, meaning or need" aria-label="Search">
+    <div class="chips" id="chips"></div>
+    <div class="list" id="list"></div>
+  </div></section>
+
+  <section id="v-today" class="view"><div class="page">
+    <h1>Today</h1><p class="sub" id="dateline"></p>
+    <div class="lvcard" id="lvcard"></div>
+    <div class="score" id="score"></div>
+    <div class="stats" id="stats"></div>
+    <p class="strk" id="strk"></p>
+    <div class="h2">Daily goals</div><div id="goals"></div>
+    <div class="h2">Prayer dhikr today</div><div class="prow" id="prayrow"></div>
+    <div class="h2">Badges</div><div class="badges" id="badges"></div>
+    <div class="h2">Last 7 days</div><div class="week" id="week"></div>
+    <p class="note">This page cannot send notifications. Set a repeating phone reminder after Fajr and after Maghrib, and open this page from it. Your progress is saved in this browser only.</p>
+  </div></section>
+</main>
+<nav>
+  <button id="t-count" class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/></svg>Count</button>
+  <button id="t-pray"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg>Prayers</button>
+  <button id="t-find"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Find</button>
+  <button id="t-lib"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h11"/></svg>Library</button>
+  <button id="t-today"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Today</button>
+</nav>
+</div>
+
+<script>
+const ITEMS=[
+{id:'subhanallah',cat:'Dhikr',name:'Subhanallah',scene:'dusk',target:33,ar:'سُبْحَانَ ٱللَّهِ',tr:'Subḥānallāh',en:'Glory be to Allah',src:'Sahih Muslim 596',
+ for:'Praising Allah after every prayer',
+ why:'Says that Allah is perfect and free of any flaw. It is the first of three phrases the Prophet ﷺ taught for after the obligatory prayers.',
+ when:'After each of the five prayers, 33 times, together with Alhamdulillah (33) and Allahu Akbar (33 or 34). Also in any spare minute.'},
+{id:'alhamdulillah',cat:'Dhikr',name:'Alhamdulillah',scene:'lake',target:33,ar:'ٱلْحَمْدُ لِلَّهِ',tr:'Alḥamdulillāh',en:'All praise is for Allah',src:'Sahih Muslim 223, 596',
+ for:'Gratitude',
+ why:'Thanks and praise to Allah. The Prophet ﷺ said that Alhamdulillah fills the scale of good deeds (Sahih Muslim 223).',
+ when:'After prayer, after eating or drinking, after any good news or blessing, and when you sneeze.'},
+{id:'allahuakbar',cat:'Dhikr',name:'Allahu Akbar',scene:'night',target:34,ar:'ٱللَّهُ أَكْبَرُ',tr:'Allāhu Akbar',en:'Allah is the Greatest',src:'Sahih Muslim 596',
+ for:'Putting worries in perspective',
+ why:'Says that Allah is greater than everything, including your problems and fears. It is also the call of the prayer and of Eid.',
+ when:'The last 33 or 34 after prayer, when you feel anxious, and in the days of Eid.'},
+{id:'tawheed',cat:'Dhikr',name:'La ilaha illallah',scene:'cosmos',target:100,ar:'لَا إِلَٰهَ إِلَّا ٱللَّهُ',tr:'Lā ilāha illallāh',en:'There is no god but Allah',src:'Jami at-Tirmidhi 3383',
+ for:'The best dhikr, renewing your faith',
+ why:'The core statement of Islam: nothing deserves worship except Allah. The Prophet ﷺ called it the best dhikr (Tirmidhi 3383).',
+ when:'Any time, especially morning and evening, and when your mind feels scattered.'},
+{id:'bihamdihi',cat:'Dhikr',name:'Subhanallahi wa bihamdihi',scene:'ocean',target:100,ar:'سُبْحَانَ ٱللَّهِ وَبِحَمْدِهِ',tr:'Subḥānallāhi wa biḥamdihi',en:'Glory and praise be to Allah',src:'Sahih al-Bukhari 6405',
+ for:'Forgiveness of sins',
+ why:'Glorifies and praises Allah together. Whoever says it 100 times in a day has their sins forgiven, even if they are like the foam of the sea (Bukhari 6405).',
+ when:'100 times in the morning or evening.'},
+{id:'salawat',cat:'Dhikr',name:'Salawat on the Prophet ﷺ',scene:'dusk',target:10,ar:'ٱللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ',tr:'Allāhumma ṣalli ʿalā Muḥammad',en:'O Allah, send blessings upon Muhammad ﷺ',src:'Sahih Muslim 408',
+ for:'Love for the Prophet ﷺ and blessings for yourself',
+ why:'Whoever sends one blessing upon the Prophet ﷺ, Allah sends ten blessings upon them (Sahih Muslim 408).',
+ when:'Especially on Fridays, when his name is mentioned, and before making dua.'},
+{id:'hawqala',cat:'Dhikr',name:'La hawla wa la quwwata illa billah',scene:'night',target:33,ar:'لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِٱللَّهِ',tr:'Lā ḥawla wa lā quwwata illā billāh',en:'There is no power or strength except with Allah',src:'Sahih al-Bukhari 6384',
+ for:'Feeling weak or overwhelmed',
+ why:'Admits that no change and no strength comes except through Allah. The Prophet ﷺ called it a treasure from the treasures of Paradise (Bukhari 6384).',
+ when:'When something feels too heavy, before a hard task, and when you hear the adhan and reach Hayya alas-salah.'},
+{id:'astaghfirullah',cat:'Istighfar',name:'Astaghfirullah',scene:'desert',target:100,ar:'أَسْتَغْفِرُ ٱللَّهَ',tr:'Astaghfirullāh',en:'I seek forgiveness from Allah',src:'Sahih Muslim 2702, Qur’an 71:10-12',
+ for:'Forgiveness, relief and provision',
+ why:'Asking Allah to forgive you. The Prophet ﷺ sought forgiveness 100 times a day (Muslim 2702). Surah Nuh links istighfar with rain, wealth and children (71:10-12).',
+ when:'Any time, 3 times after each prayer, and right after you make a mistake.'},
+{id:'istighfar-full',cat:'Istighfar',name:'Full istighfar',scene:'forest',target:3,ar:'أَسْتَغْفِرُ ٱللَّهَ ٱلْعَظِيمَ ٱلَّذِي لَا إِلَٰهَ إِلَّا هُوَ ٱلْحَيَّ ٱلْقَيُّومَ وَأَتُوبُ إِلَيْهِ',tr:'Astaghfirullāhal-ʿAẓīm alladhī lā ilāha illā Huwa al-Ḥayyul-Qayyūmu wa atūbu ilayh',en:'I seek forgiveness from Allah the Magnificent, there is no god but Him, the Ever-Living, the Sustainer, and I repent to Him',src:'Abu Dawud 1517',long:true,
+ for:'Complete forgiveness',
+ why:'A fuller form of istighfar. Whoever says it is forgiven, even if they fled from battle (Abu Dawud 1517).',
+ when:'Three times, for example before sleeping or after prayer.'},
+{id:'rabbighfir',cat:'Istighfar',name:'Rabbighfir li wa tub alayya',scene:'lake',target:100,ar:'رَبِّ ٱغْفِرْ لِي وَتُبْ عَلَيَّ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ',tr:'Rabbighfir lī wa tub ʿalayya, innaka antat-Tawwābur-Raḥīm',en:'My Lord, forgive me and accept my repentance, for You are the Accepting of repentance, the Most Merciful',src:'Abu Dawud 1516',long:true,
+ for:'Repentance and mercy',
+ why:'The Prophet ﷺ said these words up to 100 times in a single sitting (Abu Dawud 1516).',
+ when:'In a quiet moment when you want to return to Allah.'},
+{id:'sayyid',cat:'Istighfar',name:'Sayyid al-Istighfar',scene:'night',target:1,ar:'ٱللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا ٱسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَٱغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ ٱلذُّنُوبَ إِلَّا أَنْتَ',tr:'Allāhumma anta Rabbī lā ilāha illā Anta, khalaqtanī wa ana ʿabduk, wa ana ʿalā ʿahdika wa waʿdika mastaṭaʿt. Aʿūdhu bika min sharri mā ṣanaʿt, abū’u laka bini‘matika ʿalayy, wa abū’u bidhanbī faghfir lī, fa’innahu lā yaghfirudh-dhunūba illā Ant',en:'O Allah, You are my Lord, there is no god but You. You created me and I am Your servant, and I keep Your covenant and promise as best I can. I seek refuge in You from the evil I have done. I acknowledge Your favor upon me and I acknowledge my sin, so forgive me, for none forgives sins but You',src:'Sahih al-Bukhari 6306',long:true,
+ for:'The best way of asking forgiveness',
+ why:'Called the master of istighfar. Whoever says it by day with firm belief and dies that day before evening will be among the people of Paradise, and the same at night (Bukhari 6306).',
+ when:'Once in the morning and once in the evening.'},
+{id:'adam',cat:'Istighfar',name:'Dua of Adam (AS)',scene:'forest',target:7,ar:'رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَاسِرِينَ',tr:'Rabbanā ẓalamnā anfusanā wa in lam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn',en:'Our Lord, we have wronged ourselves. If You do not forgive us and have mercy on us, we will surely be among the losers',src:'Qur’an 7:23',long:true,
+ for:'Repenting after a mistake',
+ why:'The words Adam and Hawwa said after they erred. It admits the fault with no excuses and asks for mercy.',
+ when:'When you feel guilty about something you did and want to turn back to Allah.'},
+{id:'yunus',cat:'Dua',name:'Dua of Yunus (AS)',scene:'night',target:3,ar:'لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ ٱلظَّالِمِينَ',tr:'Lā ilāha illā Anta, subḥānaka, innī kuntu minaẓ-ẓālimīn',en:'None is worthy of worship except You. Glory be to You. Indeed, I have been among the wrongdoers',src:'Qur’an 21:87, Tirmidhi 3505',long:true,
+ for:'Distress, anxiety, feeling stuck',
+ why:'Yunus (AS) said it in the darkness inside the whale. The Prophet ﷺ said that no Muslim calls on Allah with it for anything except Allah answers them (Tirmidhi 3505).',
+ when:'When you feel trapped, anxious or in a hard situation.'},
+{id:'hasbunallah',cat:'Dua',name:'Hasbunallahu wa ni’mal wakil',scene:'ocean',target:7,ar:'حَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ',tr:'Ḥasbunallāhu wa niʿmal-wakīl',en:'Allah is sufficient for us, and He is the best Disposer of affairs',src:'Qur’an 3:173, Bukhari 4563',
+ for:'Fear, and trusting Allah',
+ why:'Said by Ibrahim (AS) when he was thrown into the fire, and by the Companions when they were told a large army was coming (Bukhari 4563).',
+ when:'When you are worried or threatened, or when you have done all you can and leave the rest to Allah.'},
+{id:'both-worlds',cat:'Dua',name:'Rabbana atina fid-dunya',scene:'dusk',target:7,ar:'رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ حَسَنَةً وَقِنَا عَذَابَ ٱلنَّارِ',tr:'Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāban-nār',en:'Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire',src:'Qur’an 2:201, Bukhari 6389',long:true,
+ for:'Everything good, now and later',
+ why:'The dua the Prophet ﷺ made most often (Bukhari 6389). It covers this life, the next life and protection from the Fire.',
+ when:'Any time, especially when you do not know what to ask for.'},
+{id:'knowledge',cat:'Dua',name:'Rabbi zidni ilma',scene:'cosmos',target:10,ar:'رَّبِّ زِدْنِى عِلْمًا',tr:'Rabbi zidnī ʿilmā',en:'My Lord, increase me in knowledge',src:'Qur’an 20:114',
+ for:'Study, exams and learning',
+ why:'Allah told the Prophet ﷺ to ask for more knowledge. A short dua you can say right before you study.',
+ when:'Before studying, before an exam, and when you are stuck on something.'},
+{id:'ease',cat:'Dua',name:'Rabbish rah li sadri',scene:'desert',target:11,ar:'رَبِّ ٱشْرَحْ لِى صَدْرِى وَيَسِّرْ لِىٓ أَمْرِى',tr:'Rabbish-raḥ lī ṣadrī wa yassir lī amrī',en:'My Lord, expand my chest for me and ease my task for me',src:'Qur’an 20:25-26',
+ for:'Hard tasks, stress and speaking',
+ why:'The dua of Musa (AS) before facing Pharaoh. It asks Allah to open your heart and make the task easy.',
+ when:'Before an exam, a presentation, a difficult conversation or any big task.'},
+{id:'steadfast',cat:'Dua',name:'Ya Muqallibal qulub',scene:'forest',target:21,ar:'يَا مُقَلِّبَ ٱلْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ',tr:'Yā Muqallibal-qulūb, thabbit qalbī ʿalā dīnik',en:'O Turner of hearts, keep my heart firm upon Your religion',src:'Jami at-Tirmidhi 2140',long:true,
+ for:'Staying firm in your faith',
+ why:'The Prophet ﷺ said it very often, because hearts turn between the fingers of Allah (Tirmidhi 2140).',
+ when:'Morning and evening, and when your motivation or faith feels low.'},
+{id:'guidance',cat:'Dua',name:'Allahumma inni as’alukal huda',scene:'dusk',target:10,ar:'ٱللَّهُمَّ إِنِّي أَسْأَلُكَ ٱلْهُدَىٰ وَٱلتُّقَىٰ وَٱلْعَفَافَ وَٱلْغِنَىٰ',tr:'Allāhumma innī asʾalukal-hudā wat-tuqā wal-ʿafāfa wal-ghinā',en:'O Allah, I ask You for guidance, piety, chastity, and self-sufficiency',src:'Sahih Muslim 2721',long:true,
+ for:'Guidance, God-consciousness, purity, contentment',
+ why:'A short dua of the Prophet ﷺ asking for four things: guidance, taqwa, chastity, and being content without needing others (Muslim 2721).',
+ when:'Any time. Easy to add after prayer.'},
+{id:'need',cat:'Dua',name:'Rabbi inni lima anzalta',scene:'lake',target:11,ar:'رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ',tr:'Rabbi innī limā anzalta ilayya min khayrin faqīr',en:'My Lord, indeed I am in need of whatever good You send down to me',src:'Qur’an 28:24',long:true,
+ for:'When you need provision or help',
+ why:'Musa (AS) said it alone and in need, after helping two women at a well. Allah then opened work and shelter for him.',
+ when:'When you need a job, money, a home or any help and do not know where it will come from.'},
+{id:'victory',cat:'Dua',name:'Nasrun minallah',scene:'ocean',target:7,ar:'نَصْرٌ مِّنَ ٱللَّهِ وَفَتْحٌ قَرِيبٌ',tr:'Naṣrun minallāhi wa fatḥun qarīb',en:'Help from Allah and a near victory',src:'Qur’an 61:13',
+ for:'Hope in hard times',
+ why:'From the verse where Allah promises the believers His help and a near victory. A phrase to hold on to when things look difficult.',
+ when:'During hardship, a long wait or a hard fight.'}
+];
+ITEMS.push(
+{id:'salam',cat:'Dhikr',name:'Allahumma antas-salam',scene:'lake',target:1,ar:'ٱللَّهُمَّ أَنْتَ ٱلسَّلَامُ وَمِنْكَ ٱلسَّلَامُ تَبَارَكْتَ يَا ذَا ٱلْجَلَالِ وَٱلْإِكْرَامِ',tr:'Allāhumma antas-salām wa minkas-salām, tabārakta yā dhal-jalāli wal-ikrām',en:'O Allah, You are Peace and from You comes peace. Blessed are You, O Possessor of majesty and honor',src:'Sahih Muslim 591',long:true,
+ for:'Right after the prayer ends',
+ why:'The first words the Prophet ﷺ said after finishing the prayer, after asking forgiveness three times (Sahih Muslim 591).',
+ when:'Immediately after the salam of every obligatory prayer.'},
+{id:'wahdahu',cat:'Dhikr',name:'La ilaha illallahu wahdahu',scene:'dusk',target:1,ar:'لَا إِلَٰهَ إِلَّا ٱللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ ٱلْمُلْكُ وَلَهُ ٱلْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ',tr:'Lā ilāha illallāhu waḥdahu lā sharīka lah, lahul-mulku wa lahul-ḥamdu wa huwa ʿalā kulli shayʾin qadīr',en:'There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things',src:'Sahih Muslim 597',long:true,
+ for:'Completing the 100 after prayer',
+ why:'Said after 33 Subhanallah, 33 Alhamdulillah and 33 Allahu Akbar to complete one hundred. Whoever does this has their sins forgiven, even if they are like the foam of the sea (Sahih Muslim 597).',
+ when:'Once, after the three tasbih counts.'},
+{id:'kursi',cat:'Quran',name:'Ayat al-Kursi',scene:'night',target:1,ar:'ٱللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ٱلْحَيُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ',tr:'Allāhu lā ilāha illā huwal-ḥayyul-qayyūm. Lā ta’khudhuhū sinatun wa lā nawm. Lahū mā fis-samāwāti wa mā fil-arḍ. Man dhal-ladhī yashfaʿu ʿindahū illā bi’idhnih. Yaʿlamu mā bayna aydīhim wa mā khalfahum. Wa lā yuḥīṭūna bishay’im-min ʿilmihī illā bimā shā’. Wasiʿa kursiyyuhus-samāwāti wal-arḍ. Wa lā ya’ūduhū ḥifẓuhumā. Wa huwal-ʿAliyyul-ʿAẓīm',en:'Allah, there is no god but Him, the Ever-Living, the Sustainer. Neither drowsiness nor sleep overtakes Him. To Him belongs whatever is in the heavens and the earth. Who can intercede with Him except by His permission? He knows what is before them and behind them, and they encompass nothing of His knowledge except what He wills. His Throne extends over the heavens and the earth, and preserving them does not tire Him. He is the Most High, the Most Great',src:'Qur’an 2:255, Bukhari 2311',long:true,
+ for:'Protection and reward after every prayer',
+ why:'The greatest verse of the Qur’an (Sahih Muslim 810). Reciting it before sleep brings a guardian from Allah through the night (Bukhari 2311). Reciting it after every obligatory prayer is reported to leave only death between you and Paradise (An-Nasa’i, Amal al-Yawm wal-Layla).',
+ when:'After every obligatory prayer, and before sleeping.'},
+{id:'ikhlas',cat:'Quran',name:'Surah Al-Ikhlas',scene:'cosmos',target:3,ar:'قُلْ هُوَ ٱللَّهُ أَحَدٌ ۝ ٱللَّهُ ٱلصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ',tr:'Qul huwallāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakun lahū kufuwan aḥad',en:'Say: He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born, and there is none comparable to Him',src:'Qur’an 112, Abu Dawud 5082',long:true,
+ for:'Morning, evening and before sleep',
+ why:'Says that Allah is One. The Prophet ﷺ said that reciting it with Al-Falaq and An-Nas three times in the morning and evening is enough for you in all things (Abu Dawud 5082).',
+ when:'Morning and evening. Before sleep, recite the three, blow into your hands and wipe over your body (Bukhari 5017).'},
+{id:'falaq',cat:'Quran',name:'Surah Al-Falaq',scene:'dusk',target:3,ar:'قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ',tr:'Qul aʿūdhu birabbil-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharrin-naffāthāti fil-ʿuqad. Wa min sharri ḥāsidin idhā ḥasad',en:'Say: I seek refuge in the Lord of daybreak, from the evil of what He created, from the evil of the darkness when it settles, from the evil of those who blow on knots, and from the evil of an envier when he envies',src:'Qur’an 113, Abu Dawud 5082',long:true,
+ for:'Protection from harm and envy',
+ why:'Seeking refuge with Allah from the evil of His creation, the dark night, magic and envy. One of the three protective surahs.',
+ when:'Morning and evening, and before sleep.'},
+{id:'nas',cat:'Quran',name:'Surah An-Nas',scene:'night',target:3,ar:'قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ ۝ مَلِكِ ٱلنَّاسِ ۝ إِلَٰهِ ٱلنَّاسِ ۝ مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ ۝ ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ ۝ مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ',tr:'Qul aʿūdhu birabbin-nās. Malikin-nās. Ilāhin-nās. Min sharril-waswāsil-khannās. Alladhī yuwaswisu fī ṣudūrin-nās. Minal-jinnati wan-nās',en:'Say: I seek refuge in the Lord of mankind, the King of mankind, the God of mankind, from the evil of the whisperer who slips away, who whispers in the hearts of mankind, from among jinn and mankind',src:'Qur’an 114, Abu Dawud 5082',long:true,
+ for:'Protection from whispers of doubt',
+ why:'Seeking refuge with Allah from the whispering of Shaytan. One of the three protective surahs.',
+ when:'Morning and evening, and before sleep.'},
+{id:'fajrdua',cat:'Dua',name:'Dua after Fajr',scene:'dusk',target:1,ar:'ٱللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا',tr:'Allāhumma innī asʾaluka ʿilman nāfiʿan, wa rizqan ṭayyiban, wa ʿamalan mutaqabbalan',en:'O Allah, I ask You for beneficial knowledge, good provision and accepted deeds',src:'Ibn Majah 925',long:true,
+ for:'Knowledge, provision and accepted deeds',
+ why:'The Prophet ﷺ used to say this after the salam of Fajr (Ibn Majah 925).',
+ when:'Right after the Fajr prayer.'}
+);
+ITEMS.push(
+{id:'astaghfirullah-tub',cat:'Istighfar',name:'Astaghfirullah wa atubu ilayh',scene:'desert',target:70,ar:'أَسْتَغْفِرُ ٱللَّهَ وَأَتُوبُ إِلَيْهِ',tr:'Astaghfirullāha wa atūbu ilayh',en:'I seek forgiveness from Allah and repent to Him',src:'Sahih al-Bukhari 6307',
+ for:'Forgiveness and repentance',
+ why:'The Prophet ﷺ said he sought forgiveness and repented to Allah more than 70 times every day (Bukhari 6307).',
+ when:'Any time. A good way to finish the day.'},
+{id:'afw',cat:'Istighfar',name:'Allahumma innaka afuwwun',scene:'night',target:10,ar:'ٱللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ ٱلْعَفْوَ فَٱعْفُ عَنِّي',tr:'Allāhumma innaka ʿafuwwun tuḥibbul-ʿafwa faʿfu ʿannī',en:'O Allah, You are Forgiving and You love to forgive, so forgive me',src:'Jami at-Tirmidhi 3513',long:true,
+ for:'Pardon, especially in the last 10 nights of Ramadan',
+ why:'Aisha (RA) asked what to say if she found Laylat al-Qadr, and the Prophet ﷺ taught her these words (Tirmidhi 3513).',
+ when:'The last ten nights of Ramadan, and any time you want to be pardoned.'},
+{id:'zalamtu',cat:'Istighfar',name:'Rabbi inni zalamtu nafsi',scene:'forest',target:7,ar:'رَبِّ إِنِّى ظَلَمْتُ نَفْسِى فَٱغْفِرْ لِى',tr:'Rabbi innī ẓalamtu nafsī faghfir lī',en:'My Lord, I have wronged myself, so forgive me',src:'Qur’an 28:16',
+ for:'Forgiveness after a mistake',
+ why:'The words of Musa (AS) after he made a mistake. Allah forgave him right after (28:16).',
+ when:'Right after you slip, when you feel the weight of it.'},
+{id:'nurana',cat:'Istighfar',name:'Rabbana atmim lana nurana',scene:'cosmos',target:7,ar:'رَبَّنَآ أَتْمِمْ لَنَا نُورَنَا وَٱغْفِرْ لَنَآ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ',tr:'Rabbanā atmim lanā nūranā waghfir lanā, innaka ʿalā kulli shay’in qadīr',en:'Our Lord, perfect our light for us and forgive us. Indeed, You have power over all things',src:'Qur’an 66:8',long:true,
+ for:'Light, forgiveness and a good ending',
+ why:'The dua of the believers on the Day of Judgment, as Allah describes them in Surah At-Tahrim.',
+ when:'When you ask for guidance in life and a good meeting with Allah.'},
+{id:'azim-bihamdihi',cat:'Dhikr',name:'Subhanallahi wa bihamdihi, Subhanallahil Azim',scene:'ocean',target:33,ar:'سُبْحَانَ ٱللَّهِ وَبِحَمْدِهِ، سُبْحَانَ ٱللَّهِ ٱلْعَظِيمِ',tr:'Subḥānallāhi wa biḥamdihi, subḥānallāhil-ʿAẓīm',en:'Glory and praise be to Allah, glory be to Allah the Magnificent',src:'Sahih al-Bukhari 6406',long:true,
+ for:'A light phrase that weighs heavy',
+ why:'The Prophet ﷺ said two phrases are light on the tongue, heavy on the scale and beloved to Ar-Rahman: these two (Bukhari 6406).',
+ when:'Any time, walking, waiting or traveling.'},
+{id:'radiytu',cat:'Dhikr',name:'Radiytu billahi rabba',scene:'dusk',target:3,ar:'رَضِيتُ بِٱللَّهِ رَبًّا وَبِٱلْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا',tr:'Raḍītu billāhi rabbā, wa bil-islāmi dīnā, wa bi-Muḥammadin nabiyyā',en:'I am pleased with Allah as my Lord, Islam as my religion and Muhammad as my prophet',src:'Sahih Muslim 1884',long:true,
+ for:'Contentment with your faith',
+ why:'The Prophet ﷺ said that whoever is pleased with Allah as Lord, Islam as religion and Muhammad as prophet, Paradise is guaranteed for them (Muslim 1884).',
+ when:'Morning and evening, and after the adhan.'},
+{id:'bismillah-yadurru',cat:'Dhikr',name:'Bismillahil ladhi la yadurru',scene:'night',target:3,ar:'بِسْمِ ٱللَّهِ ٱلَّذِي لَا يَضُرُّ مَعَ ٱسْمِهِ شَيْءٌ فِي ٱلْأَرْضِ وَلَا فِي ٱلسَّمَاءِ وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ',tr:'Bismillāhil-ladhī lā yaḍurru maʿasmihī shay’un fil-arḍi wa lā fis-samā’i wa huwas-Samīʿul-ʿAlīm',en:'In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing',src:'Abu Dawud 5088, Tirmidhi 3388',long:true,
+ for:'Protection through the day and night',
+ why:'The Prophet ﷺ said that whoever says it three times in the morning and three times in the evening will not be harmed by anything (Abu Dawud 5088).',
+ when:'Three times in the morning and three times in the evening.'},
+{id:'sleep',cat:'Dua',name:'Bismika Allahumma amutu wa ahya',scene:'night',target:1,ar:'بِٱسْمِكَ ٱللَّهُمَّ أَمُوتُ وَأَحْيَا',tr:'Bismika Allāhumma amūtu wa aḥyā',en:'In Your name, O Allah, I die and I live',src:'Sahih al-Bukhari 6324',
+ for:'Before sleeping',
+ why:'The words the Prophet ﷺ said when he lay down to sleep (Bukhari 6324).',
+ when:'In bed, right before you sleep.'},
+{id:'wake',cat:'Dua',name:'Alhamdu lillahil ladhi ahyana',scene:'dusk',target:1,ar:'ٱلْحَمْدُ لِلَّهِ ٱلَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ ٱلنُّشُورُ',tr:'Alḥamdu lillāhil-ladhī aḥyānā baʿda mā amātanā wa ilayhin-nushūr',en:'All praise is for Allah who gave us life after causing us to die, and to Him is the resurrection',src:'Sahih al-Bukhari 6312',long:true,
+ for:'Waking up',
+ why:'The words the Prophet ﷺ said when he woke up (Bukhari 6312). Sleep is described as a small death.',
+ when:'First thing when you wake up.'},
+{id:'karb',cat:'Dua',name:'La ilaha illallahul Azimul Halim',scene:'ocean',target:3,ar:'لَا إِلَٰهَ إِلَّا ٱللَّهُ ٱلْعَظِيمُ ٱلْحَلِيمُ، لَا إِلَٰهَ إِلَّا ٱللَّهُ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ، لَا إِلَٰهَ إِلَّا ٱللَّهُ رَبُّ ٱلسَّمَاوَاتِ وَرَبُّ ٱلْأَرْضِ وَرَبُّ ٱلْعَرْشِ ٱلْكَرِيمِ',tr:'Lā ilāha illallāhul-ʿAẓīmul-Ḥalīm, lā ilāha illallāhu Rabbul-ʿarshil-ʿaẓīm, lā ilāha illallāhu Rabbus-samāwāti wa Rabbul-arḍi wa Rabbul-ʿarshil-karīm',en:'There is no god but Allah, the Magnificent, the Forbearing. There is no god but Allah, Lord of the Mighty Throne. There is no god but Allah, Lord of the heavens, Lord of the earth and Lord of the Noble Throne',src:'Sahih al-Bukhari 6346',long:true,
+ for:'Times of distress and worry',
+ why:'The Prophet ﷺ used to say this in times of distress (Bukhari 6346).',
+ when:'When you are in trouble, anxious or under pressure.'},
+{id:'hayyu',cat:'Dua',name:'Ya Hayyu ya Qayyum',scene:'cosmos',target:7,ar:'يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ',tr:'Yā Ḥayyu yā Qayyūm, biraḥmatika astaghīth',en:'O Ever-Living, O Sustainer, in Your mercy I seek relief',src:'Jami at-Tirmidhi 3524',long:true,
+ for:'Calling for help when things are heavy',
+ why:'When something worried the Prophet ﷺ, he would say this (Tirmidhi 3524).',
+ when:'When you need relief fast, such as stress, worry or hardship.'},
+{id:'hamm',cat:'Dua',name:'Allahumma inni audhu bika minal hammi',scene:'lake',target:3,ar:'ٱللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ ٱلْهَمِّ وَٱلْحَزَنِ، وَٱلْعَجْزِ وَٱلْكَسَلِ، وَٱلْبُخْلِ وَٱلْجُبْنِ، وَضَلَعِ ٱلدَّيْنِ وَغَلَبَةِ ٱلرِّجَالِ',tr:'Allāhumma innī aʿūdhu bika minal-hammi wal-ḥazan, wal-ʿajzi wal-kasal, wal-bukhli wal-jubn, wa ḍalaʿid-dayni wa ghalabatir-rijāl',en:'O Allah, I seek refuge in You from worry and sadness, from weakness and laziness, from stinginess and cowardice, from the burden of debt and from being overpowered by men',src:'Sahih al-Bukhari 6369',long:true,
+ for:'Worry, laziness and debt',
+ why:'A dua the Prophet ﷺ made often. It asks Allah to protect you from worry, sadness, weakness, laziness, stinginess, cowardice and heavy debt (Bukhari 6369).',
+ when:'Morning and evening, and when you feel stuck, unmotivated or under financial pressure.'},
+{id:'kfini',cat:'Dua',name:'Allahumma-kfini bihalalika',scene:'desert',target:3,ar:'ٱللَّهُمَّ ٱكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ',tr:'Allāhummak-finī biḥalālika ʿan ḥarāmik, wa aghninī bifaḍlika ʿamman siwāk',en:'O Allah, suffice me with what is lawful so I do not need what is forbidden, and make me independent of everyone except You by Your favor',src:'Jami at-Tirmidhi 3563',long:true,
+ for:'Halal provision and getting out of debt',
+ why:'The Prophet ﷺ taught this to a man who could not pay off his debt, and said Allah would pay it for him even if it were as large as a mountain (Tirmidhi 3563).',
+ when:'When you need money, a job, or relief from debt.'},
+{id:'sabr',cat:'Dua',name:'Rabbana afrigh alayna sabran',scene:'forest',target:7,ar:'رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا',tr:'Rabbanā afrigh ʿalaynā ṣabran wa thabbit aqdāmanā',en:'Our Lord, pour patience upon us and make our feet firm',src:'Qur’an 2:250',
+ for:'Patience and staying firm',
+ why:'The dua of the believers with Talut when they faced a much larger army, asking Allah for patience and firmness.',
+ when:'When you must be patient or keep going through something hard.'},
+{id:'tuzigh',cat:'Dua',name:'Rabbana la tuzigh qulubana',scene:'night',target:7,ar:'رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ',tr:'Rabbanā lā tuzigh qulūbanā baʿda idh hadaytanā wa hab lanā min ladunka raḥmah, innaka antal-Wahhāb',en:'Our Lord, do not let our hearts deviate after You have guided us, and grant us mercy from Yourself. You are the Bestower',src:'Qur’an 3:8',long:true,
+ for:'Keeping your heart on the right path',
+ why:'A dua of those firmly grounded in knowledge, asking Allah not to let their hearts go astray after being guided.',
+ when:'When you fear drifting from your faith or habits.'},
+{id:'ibrahim',cat:'Dua',name:'Dua of Ibrahim (AS)',scene:'dusk',target:3,ar:'رَبِّ ٱجْعَلْنِى مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِى ۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ ۝ رَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ',tr:'Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, rabbanā wa taqabbal duʿā’. Rabbanagh-fir lī wa liwālidayya wa lilmu’minīna yawma yaqūmul-ḥisāb',en:'My Lord, make me an establisher of prayer, and from my descendants. Our Lord, accept my dua. Our Lord, forgive me, my parents and the believers on the day the account is established',src:'Qur’an 14:40-41',long:true,
+ for:'Prayer, family and your parents',
+ why:'The dua of Ibrahim (AS). It asks for steady prayer for you and your children, and forgiveness for you, your parents and the believers.',
+ when:'After prayer, or when you make dua for your family.'},
+{id:'parents',cat:'Dua',name:'Rabbir hamhuma',scene:'lake',target:7,ar:'رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا',tr:'Rabbir-ḥamhumā kamā rabbayānī ṣaghīrā',en:'My Lord, have mercy on them as they raised me when I was small',src:'Qur’an 17:24',
+ for:'Your parents',
+ why:'Allah teaches this dua for parents in Surah Al-Isra, right after commanding kindness to them.',
+ when:'Whenever you think of your parents, whether they are alive or have passed away.'},
+{id:'family',cat:'Dua',name:'Rabbana hab lana min azwajina',scene:'dusk',target:3,ar:'رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعْيُنٍ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا',tr:'Rabbanā hab lanā min azwājinā wa dhurriyyātinā qurrata aʿyunin waj-ʿalnā lil-muttaqīna imāmā',en:'Our Lord, grant us from our spouses and offspring comfort to our eyes, and make us leaders for the righteous',src:'Qur’an 25:74',long:true,
+ for:'Marriage, spouse and children',
+ why:'Part of the description of the servants of Ar-Rahman in Surah Al-Furqan. It asks for a family that brings joy and that helps you be righteous.',
+ when:'When you ask Allah for a good spouse, a stable marriage or good children.'},
+{id:'ayyub',cat:'Dua',name:'Dua of Ayyub (AS)',scene:'ocean',target:7,ar:'أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ',tr:'Annī massaniyaḍ-ḍurru wa anta arḥamur-rāḥimīn',en:'Indeed, hardship has touched me, and You are the Most Merciful of the merciful',src:'Qur’an 21:83',
+ for:'Illness and hardship',
+ why:'The dua of Ayyub (AS) during his long trial. It does not ask for anything directly. It states the need and trusts in Allah’s mercy.',
+ when:'When you are sick, struggling or at the end of your strength.'}
+);
+ITEMS.push(
+{id:'eat-before',cat:'Dua',name:'Bismillah before eating',scene:'dusk',target:1,ar:'بِسْمِ ٱللَّهِ',tr:'Bismillāh',en:'In the name of Allah',src:'Jami at-Tirmidhi 1858',
+ for:'Before you eat or drink',
+ why:'The Prophet ﷺ taught saying Bismillah before eating. If you forget at the start, say Bismillahi awwalahu wa akhirahu when you remember (Abu Dawud 3767).',
+ when:'At the start of every meal and drink.'},
+{id:'eat-after',cat:'Dua',name:'Alhamdulillah after eating',scene:'lake',target:1,ar:'ٱلْحَمْدُ لِلَّهِ ٱلَّذِي أَطْعَمَنِي هَٰذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ',tr:'Alḥamdu lillāhil-ladhī aṭʿamanī hādhā wa razaqanīhi min ghayri ḥawlin minnī wa lā quwwah',en:'All praise is for Allah who fed me this and provided it for me, with no power or might from me',src:'Abu Dawud 4023',long:true,
+ for:'After you eat',
+ why:'The Prophet ﷺ said that whoever says this after eating has their past sins forgiven (Abu Dawud 4023).',
+ when:'After finishing a meal.'},
+{id:'leave-home',cat:'Dua',name:'Bismillah tawakkaltu alallah',scene:'dusk',target:1,ar:'بِسْمِ ٱللَّهِ تَوَكَّلْتُ عَلَى ٱللَّهِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِٱللَّهِ',tr:'Bismillāh, tawakkaltu ʿalallāh, wa lā ḥawla wa lā quwwata illā billāh',en:'In the name of Allah, I trust in Allah, and there is no power or strength except with Allah',src:'Abu Dawud 5095',long:true,
+ for:'Leaving your home',
+ why:'The Prophet ﷺ said that whoever says this when leaving home is told: you are guided, defended and protected (Abu Dawud 5095).',
+ when:'Every time you step out of the door.'},
+{id:'enter-home',cat:'Dua',name:'Bismillahi walajna',scene:'lake',target:1,ar:'بِسْمِ ٱللَّهِ وَلَجْنَا، وَبِسْمِ ٱللَّهِ خَرَجْنَا، وَعَلَىٰ رَبِّنَا تَوَكَّلْنَا',tr:'Bismillāhi walajnā, wa bismillāhi kharajnā, wa ʿalā rabbinā tawakkalnā',en:'In the name of Allah we enter, in the name of Allah we leave, and upon our Lord we rely',src:'Abu Dawud 5096',long:true,
+ for:'Entering your home',
+ why:'Said when entering the house, followed by greeting your family with salam (Abu Dawud 5096).',
+ when:'When you come in.'},
+{id:'travel',cat:'Dua',name:'Subhanalladhi sakhkhara lana hadha',scene:'ocean',target:1,ar:'سُبْحَانَ ٱلَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقْرِنِينَ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ',tr:'Subḥānal-ladhī sakhkhara lanā hādhā wa mā kunnā lahū muqrinīn, wa innā ilā rabbinā lamunqalibūn',en:'Glory to Him who subjected this to us, and we could never have done it ourselves. And to our Lord we will return',src:'Qur’an 43:13-14, Muslim 1342',long:true,
+ for:'Starting a journey',
+ why:'Said when you get into a car, plane or any ride. The Prophet ﷺ said it when he mounted his animal for a trip (Muslim 1342).',
+ when:'When you start a trip.'},
+{id:'stop-place',cat:'Dua',name:'Audhu bikalimatillahit-tammat',scene:'night',target:3,ar:'أَعُوذُ بِكَلِمَاتِ ٱللَّهِ ٱلتَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ',tr:'Aʿūdhu bikalimātillāhit-tāmmāti min sharri mā khalaq',en:'I seek refuge in the perfect words of Allah from the evil of what He created',src:'Sahih Muslim 2708',long:true,
+ for:'Protection when you arrive somewhere new',
+ why:'The Prophet ﷺ said that whoever says it when stopping at a place will not be harmed by anything until they leave it (Muslim 2708).',
+ when:'When you arrive at a hotel, a rest stop or any new place.'},
+{id:'nightmare',cat:'Dua',name:'Audhu bikalimatillah min ghadabihi',scene:'night',target:1,ar:'أَعُوذُ بِكَلِمَاتِ ٱللَّهِ ٱلتَّامَّاتِ مِنْ غَضَبِهِ وَعِقَابِهِ، وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ ٱلشَّيَاطِينِ وَأَنْ يَحْضُرُونِ',tr:'Aʿūdhu bikalimātillāhit-tāmmāti min ghaḍabihī wa ʿiqābih, wa sharri ʿibādih, wa min hamazātish-shayāṭīni wa an yaḥḍurūn',en:'I seek refuge in the perfect words of Allah from His anger and punishment, from the evil of His servants, and from the whisperings of the devils and that they be present with me',src:'Abu Dawud 3893',long:true,
+ for:'Fear or trouble sleeping at night',
+ why:'The Prophet ﷺ taught this for someone who is startled or afraid in their sleep (Abu Dawud 3893). After a bad dream, he also taught to seek refuge in Allah from it (Muslim 2261).',
+ when:'When you wake up scared or cannot sleep out of fear.'},
+{id:'newlywed',cat:'Dua',name:'Barakallahu laka',scene:'dusk',target:1,ar:'بَارَكَ ٱللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ',tr:'Bārakallāhu laka wa bāraka ʿalayka wa jamaʿa baynakumā fī khayr',en:'May Allah bless you, shower blessings upon you and unite you both in goodness',src:'Abu Dawud 2130',long:true,
+ for:'Congratulating a newly married couple',
+ why:'What the Prophet ﷺ said to a person who had just married (Abu Dawud 2130).',
+ when:'At a wedding or when someone you know gets married.'},
+{id:'inna-lillah',cat:'Dua',name:'Inna lillahi wa inna ilayhi rajiun',scene:'night',target:3,ar:'إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَٰجِعُونَ',tr:'Innā lillāhi wa innā ilayhi rājiʿūn',en:'We belong to Allah and to Him we will return',src:'Qur’an 2:156',
+ for:'Loss and grief',
+ why:'What Allah teaches the patient to say when a calamity strikes them (Qur’an 2:155-156).',
+ when:'When you hear of a death or face a loss.'},
+{id:'ajurni',cat:'Dua',name:'Allahumma ajurni fi musibati',scene:'lake',target:1,ar:'ٱللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا',tr:'Allāhumma ajurnī fī muṣībatī wa akhlif lī khayran minhā',en:'O Allah, reward me in my calamity and replace it with something better',src:'Sahih Muslim 918',long:true,
+ for:'After a loss or setback',
+ why:'The Prophet ﷺ taught saying this together with Inna lillahi wa inna ilayhi rajiun when a calamity strikes (Muslim 918).',
+ when:'After any loss, big or small.'},
+{id:'istikhara',cat:'Dua',name:'Dua of Istikhara',scene:'cosmos',target:1,ar:'ٱللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ ٱلْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ ٱلْغُيُوبِ. ٱللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَٰذَا ٱلْأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَٱقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَٰذَا ٱلْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَٱصْرِفْهُ عَنِّي وَٱصْرِفْنِي عَنْهُ، وَٱقْدُرْ لِيَ ٱلْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ',tr:'Allāhumma innī astakhīruka biʿilmik, wa astaqdiruka biqudratik, wa asʾaluka min faḍlikal-ʿaẓīm, fa’innaka taqdiru wa lā aqdir, wa taʿlamu wa lā aʿlam, wa anta ʿallāmul-ghuyūb. Allāhumma in kunta taʿlamu anna hādhal-amra khayrun lī fī dīnī wa maʿāshī wa ʿāqibati amrī, faqdurhu lī wa yassirhu lī thumma bārik lī fīh. Wa in kunta taʿlamu anna hādhal-amra sharrun lī fī dīnī wa maʿāshī wa ʿāqibati amrī, faṣrifhu ʿannī waṣrifnī ʿanh, waqdur liyal-khayra ḥaythu kāna thumma arḍinī bih',en:'O Allah, I ask You for the best by Your knowledge and ask for ability by Your power, and I ask for Your great favor. You are able and I am not, You know and I do not, and You are the Knower of the unseen. O Allah, if You know this matter to be good for me in my religion, my livelihood and the outcome of my affairs, then decree it for me, make it easy for me and bless it for me. And if You know it to be bad for me in my religion, my livelihood and the outcome of my affairs, then turn it away from me and turn me away from it, and decree the good for me wherever it is, then make me content with it',src:'Sahih al-Bukhari 1162',long:true,
+ for:'Making a big decision',
+ why:'Taught by the Prophet ﷺ for choices where you are unsure (Bukhari 1162). You pray two voluntary rakat, then make this dua and name your matter.',
+ when:'Before a big choice such as marriage, a job, a move or a purchase. Pray two voluntary rakat first, then say it.'},
+{id:'anger',cat:'Dua',name:'Audhu billahi minash-shaytan',scene:'forest',target:3,ar:'أَعُوذُ بِٱللَّهِ مِنَ ٱلشَّيْطَانِ ٱلرَّجِيمِ',tr:'Aʿūdhu billāhi minash-shayṭānir-rajīm',en:'I seek refuge in Allah from the accursed devil',src:'Sahih al-Bukhari 6115',
+ for:'Anger',
+ why:'The Prophet ﷺ said that if an angry person says these words, their anger will go away (Bukhari 6115).',
+ when:'The moment you feel anger rising.'},
+{id:'wudu-after',cat:'Dua',name:'Ashhadu an la ilaha illallah',scene:'lake',target:1,ar:'أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا ٱللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ',tr:'Ashhadu an lā ilāha illallāhu waḥdahu lā sharīka lah, wa ashhadu anna Muḥammadan ʿabduhu wa rasūluh',en:'I bear witness that there is no god but Allah alone with no partner, and I bear witness that Muhammad is His servant and messenger',src:'Sahih Muslim 234',long:true,
+ for:'After wudu',
+ why:'The Prophet ﷺ said that whoever says this after wudu has the eight gates of Paradise opened for them (Muslim 234).',
+ when:'Right after you finish wudu.'},
+{id:'masjid-in',cat:'Dua',name:'Allahummaftah li abwaba rahmatik',scene:'dusk',target:1,ar:'ٱللَّهُمَّ ٱفْتَحْ لِي أَبْوَابَ رَحْمَتِكَ',tr:'Allāhumma-ftaḥ lī abwāba raḥmatik',en:'O Allah, open the doors of Your mercy for me',src:'Sahih Muslim 713',
+ for:'Entering the masjid',
+ why:'What the Prophet ﷺ taught to say when entering the masjid (Muslim 713).',
+ when:'When you step into the masjid, right foot first.'},
+{id:'masjid-out',cat:'Dua',name:'Allahumma inni asaluka min fadlik',scene:'dusk',target:1,ar:'ٱللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ',tr:'Allāhumma innī asʾaluka min faḍlik',en:'O Allah, I ask You for Your bounty',src:'Sahih Muslim 713',
+ for:'Leaving the masjid',
+ why:'What the Prophet ﷺ taught to say when leaving the masjid (Muslim 713).',
+ when:'When you step out of the masjid, left foot first.'},
+{id:'shifa',cat:'Dua',name:'Allahumma rabban-nas adhhibil bas',scene:'forest',target:3,ar:'ٱللَّهُمَّ رَبَّ ٱلنَّاسِ أَذْهِبِ ٱلْبَأْسَ، ٱشْفِ أَنْتَ ٱلشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا',tr:'Allāhumma rabban-nās, adhhibil-ba’s, ishfi antash-Shāfī, lā shifā’a illā shifā’uk, shifā’an lā yughādiru saqamā',en:'O Allah, Lord of mankind, remove the harm and heal. You are the Healer. There is no healing except Your healing, a healing that leaves no illness',src:'Sahih al-Bukhari 5675',long:true,
+ for:'Illness, for yourself or someone else',
+ why:'The Prophet ﷺ said this for the sick (Bukhari 5675). It asks Allah for a complete healing.',
+ when:'When you or someone you love is ill, or when you visit the sick.'},
+{id:'rain',cat:'Dua',name:'Allahumma sayyiban nafia',scene:'forest',target:1,ar:'ٱللَّهُمَّ صَيِّبًا نَافِعًا',tr:'Allāhumma ṣayyiban nāfiʿā',en:'O Allah, make it a beneficial rain',src:'Sahih al-Bukhari 1032',
+ for:'When it rains',
+ why:'What the Prophet ﷺ said when he saw rain (Bukhari 1032).',
+ when:'When it starts to rain.'}
+);
+const FEELS=[
+ {n:'Anxious',h:160,items:['yunus','karb','hayyu','hamm','hasbunallah','hawqala']},
+ {n:'Overwhelmed',h:175,items:['hawqala','ease','hayyu','sabr','karb','hamm']},
+ {n:'Sad',h:350,items:['hamm','ayyub','karb','hayyu','yunus']},
+ {n:'Low or hopeless',h:215,support:true,items:['hayyu','hamm','ayyub','victory','hasbunallah']},
+ {n:'Guilty',h:140,items:['astaghfirullah','adam','zalamtu','sayyid','rabbighfir']},
+ {n:'Angry',h:12,items:['anger','ease']},
+ {n:'Afraid',h:262,items:['hasbunallah','bismillah-yadurru','kursi','nightmare','karb']},
+ {n:'Tired or weak',h:205,items:['hawqala','hamm','ease']},
+ {n:'Lonely',h:232,items:['yunus','need','hayyu','hasbunallah']},
+ {n:'Confused',h:150,items:['istikhara','guidance','steadfast','tuzigh','knowledge']},
+ {n:'Unmotivated',h:38,items:['hamm','steadfast','knowledge','ease']},
+ {n:'Stressed',h:190,items:['ease','knowledge','hawqala','sabr']},
+ {n:'Money worries',h:48,items:['kfini','need','hamm','astaghfirullah']},
+ {n:'Hurt',h:335,items:['ayyub','sabr','hamm','hayyu']},
+ {n:'Sick',h:120,items:['shifa','ayyub','karb']},
+ {n:'Grieving',h:222,items:['inna-lillah','ajurni','sabr']},
+ {n:'Grateful',h:22,items:['alhamdulillah','bihamdihi','eat-after']},
+ {n:'Happy',h:46,items:['alhamdulillah','bihamdihi','salawat']},
+ {n:'Hopeful',h:176,items:['victory','both-worlds','guidance']}
+];
+const SITS=[
+ {n:'Waking and sleeping',scene:'night',items:['wake','sleep','nightmare','kursi','ikhlas','falaq','nas']},
+ {n:'Food and drink',scene:'dusk',items:['eat-before','eat-after','alhamdulillah']},
+ {n:'Home',scene:'lake',items:['leave-home','enter-home','bismillah-yadurru']},
+ {n:'Travel',scene:'ocean',items:['travel','stop-place','leave-home']},
+ {n:'Prayer and masjid',scene:'desert',items:['wudu-after','masjid-in','masjid-out','salam','fajrdua','kursi']},
+ {n:'Family and marriage',scene:'dusk',items:['newlywed','family','ibrahim','parents']},
+ {n:'Illness and healing',scene:'forest',items:['shifa','ayyub','karb','hayyu']},
+ {n:'Loss and grief',scene:'night',items:['inna-lillah','ajurni','sabr','ayyub']},
+ {n:'Decisions',scene:'cosmos',items:['istikhara','guidance','steadfast','tuzigh']},
+ {n:'Study and work',scene:'cosmos',items:['knowledge','ease','kfini','need']},
+ {n:'Money and provision',scene:'desert',items:['kfini','need','hamm','astaghfirullah']},
+ {n:'Forgiveness',scene:'forest',items:['astaghfirullah','sayyid','rabbighfir','istighfar-full','adam','zalamtu','afw']},
+ {n:'Protection',scene:'night',items:['kursi','ikhlas','falaq','nas','bismillah-yadurru','stop-place']},
+ {n:'Weather',scene:'ocean',items:['rain','alhamdulillah']}
+];
+const GOALS=['astaghfirullah','bihamdihi','salawat','subhanallah','alhamdulillah','allahuakbar'];
+const AFTER=(x)=>[{id:'astaghfirullah',t:3},{id:'salam'}].concat(x||[],[{id:'kursi'},{id:'subhanallah',t:33},{id:'alhamdulillah',t:33},{id:'allahuakbar',t:33},{id:'wahdahu'}]);
+const DAILY=[{id:'sayyid'},{id:'bihamdihi'},{id:'ikhlas'},{id:'falaq'},{id:'nas'},{id:'salawat'}];
+const SLEEP=[{id:'ikhlas'},{id:'falaq'},{id:'nas'},{id:'istighfar-full'}];
+const PRAYERS=[
+ {id:'fajr',name:'Fajr',sub:'After the prayer, then your morning adhkar',steps:AFTER([{id:'fajrdua'}]).concat(DAILY),note:'The Prophet ﷺ said that staying seated in dhikr after Fajr until sunrise, then praying two rakat, earns the reward of a complete Hajj and Umrah (Tirmidhi 586).'},
+ {id:'dhuhr',name:'Dhuhr',sub:'The standard dhikr after the prayer',steps:AFTER(),note:'The same set is read after every obligatory prayer (Muslim 591, 597).'},
+ {id:'asr',name:'Asr',sub:'The standard dhikr after the prayer',steps:AFTER(),note:'The time for your evening adhkar starts after Asr. You can read them now or after Maghrib.'},
+ {id:'maghrib',name:'Maghrib',sub:'After the prayer, then your evening adhkar',steps:AFTER().concat(DAILY),note:'The three protective surahs and Sayyid al-Istighfar are read both morning and evening (Abu Dawud 5082, Bukhari 6306).'},
+ {id:'isha',name:'Isha',sub:'After the prayer, then before sleep',steps:AFTER().concat(SLEEP),note:'Before sleep, recite the three surahs, blow into your hands and wipe over your body (Bukhari 5017).'}
+];
+const curTarget=()=>S.curT||byId(S.cur).target;
+const pk=(id,t)=>t?id+'@'+t:id;
+const key=()=>pk(S.cur,S.curT);
+const SCENES={
+ dusk:{sky:['#f7a65f','#c0638a','#3a2c6e'],body:{x:.76,y:.3,r:.06,c:'#ffe6b8',g:'255,214,150'},hills:['#7a5398','#55397f','#2f2559'],mosque:true},
+ night:{sky:['#070b22','#14224f','#2c4580'],body:{x:.22,y:.2,r:.045,c:'#eef1f8',g:'200,215,255'},hills:['#12204a','#0c1635','#070e24'],stars:70},
+ forest:{sky:['#24403a','#3a5d50','#1f3a31'],hills:['#2f6b4b','#25583d','#173d2a'],rain:150},
+ ocean:{sky:['#0d4263','#1d7f9b','#0a3350'],body:{x:.8,y:.22,r:.04,c:'#f4ecd2',g:'255,240,200'},hills:['#1b8aa3','#146f8a','#0c4f6b'],waves:true},
+ desert:{sky:['#f4c58e','#dc9460','#8e503b'],body:{x:.25,y:.3,r:.07,c:'#fff0cf',g:'255,230,180'},hills:['#c9824e','#a8663f','#7c4630'],pyramids:true},
+ lake:{sky:['#1f3a55','#58798a','#9db4a2'],body:{x:.7,y:.25,r:.05,c:'#f3efe0',g:'240,240,220'},hills:['#38596a','#2b4857','#1d3440'],stars:20},
+ cosmos:{sky:['#04050e','#150d2b','#3a1a2c'],hills:['#1b1030','#120a22','#0a0615'],stars:130,planet:true}
+};
+function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function drawScene(cv,key){
+  const s=SCENES[key],r=cv.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);
+  const W=cv.width=Math.max(2,Math.round(r.width*d)),H=cv.height=Math.max(2,Math.round(r.height*d));
+  const c=cv.getContext('2d'),R=rng(key.length*977+11);
+  const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,s.sky[0]);g.addColorStop(.55,s.sky[1]);g.addColorStop(1,s.sky[2]);
+  c.fillStyle=g;c.fillRect(0,0,W,H);
+  if(s.stars)for(let i=0;i<s.stars;i++){c.fillStyle='rgba(255,255,255,'+(.25+R()*.65)+')';c.beginPath();c.arc(R()*W,R()*H*.62,(.5+R()*1.1)*d,0,7);c.fill()}
+  if(s.body){const b=s.body,x=b.x*W,y=b.y*H,rr=b.r*W,gg=c.createRadialGradient(x,y,rr*.6,x,y,rr*5);gg.addColorStop(0,'rgba('+b.g+',.5)');gg.addColorStop(1,'rgba('+b.g+',0)');c.fillStyle=gg;c.fillRect(0,0,W,H);c.fillStyle=b.c;c.beginPath();c.arc(x,y,rr,0,7);c.fill()}
+  if(s.planet){const x=W*.72,y=H*.26,rr=W*.09;const pg=c.createRadialGradient(x-rr*.3,y-rr*.3,rr*.1,x,y,rr);pg.addColorStop(0,'#ffb27a');pg.addColorStop(1,'#a8431a');c.fillStyle=pg;c.beginPath();c.arc(x,y,rr,0,7);c.fill();c.strokeStyle='rgba(255,200,160,.55)';c.lineWidth=2*d;c.beginPath();c.ellipse(x,y,rr*1.7,rr*.4,-.35,0,7);c.stroke()}
+  const bases=[.6,.7,.8];
+  for(let k=0;k<3;k++){
+    const base=H*bases[k],amp=H*(.045+.02*k)*(s.waves?.5:1),f1=(s.waves?.03:.008)/d*(1+k*.4),f2=f1*2.3,p1=R()*6,p2=R()*6;
+    c.fillStyle=s.hills[k];c.beginPath();c.moveTo(0,H);
+    for(let x=0;x<=W;x+=6){c.lineTo(x,base+Math.sin(x*f1+p1)*amp+Math.sin(x*f2+p2)*amp*.5)}
+    c.lineTo(W,H);c.closePath();c.fill();
+    if(k===1&&s.pyramids){c.fillStyle='#b9714a';[[.28,.2],[.52,.13]].forEach(a=>{const bx=W*a[0],w=W*a[1],h=w*.85,by=base+amp*.3;c.beginPath();c.moveTo(bx-w/2,by);c.lineTo(bx,by-h);c.lineTo(bx+w/2,by);c.closePath();c.fill()});c.fillStyle=s.hills[k];c.beginPath();c.moveTo(0,H);for(let x=0;x<=W;x+=6)c.lineTo(x,base+amp*.6+Math.sin(x*f1+p1)*amp*.7);c.lineTo(W,H);c.fill()}
+    if(k===1&&s.mosque){c.fillStyle=s.hills[2];const bx=W*.68,by=base+amp*.2,u=W*.016;c.beginPath();c.arc(bx,by,u*5,Math.PI,0);c.fill();c.fillRect(bx-u*7,by-u*3,u*14,u*3);c.fillRect(bx+u*8,by-u*15,u*1.8,u*15);c.beginPath();c.moveTo(bx+u*7.4,by-u*15);c.lineTo(bx+u*8.9,by-u*19);c.lineTo(bx+u*10.4,by-u*15);c.fill();c.fillRect(bx-u*10,by-u*13,u*1.8,u*13);c.beginPath();c.moveTo(bx-u*10.6,by-u*13);c.lineTo(bx-u*9.1,by-u*17);c.lineTo(bx-u*7.6,by-u*13);c.fill()}
+  }
+  if(s.rain){c.strokeStyle='rgba(220,235,230,.22)';c.lineWidth=d;for(let i=0;i<s.rain;i++){const x=R()*W,y=R()*H,l=(12+R()*18)*d;c.beginPath();c.moveTo(x,y);c.lineTo(x-l*.2,y+l);c.stroke()}}
+}
+
+/* state */
+const KEY='dhikr-beads-v1';
+let S={cur:'subhanallah',prog:{},log:{},xp:null,total:null,rounds:0,comp:{},badges:{},sound:true,pray:{},plan:null,curT:null,fav:{},frozen:{},freezes:1,awarded:0};
+try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');if(o&&typeof o==='object')S=Object.assign(S,o)}catch(e){}
+(function migrate(){const sum=Object.values(S.log).reduce((a,o)=>a+Object.values(o).reduce((x,y)=>x+y,0),0);if(typeof S.total!=='number')S.total=sum;if(typeof S.xp!=='number')S.xp=sum;if(!S.comp)S.comp={};if(!S.pray)S.pray={};if(!S.fav)S.fav={};if(!S.frozen)S.frozen={};if(typeof S.freezes!=='number')S.freezes=1;if(typeof S.awarded!=='number')S.awarded=0;if(!S.badges)S.badges={};})();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+const $=s=>document.querySelector(s);
+const byId=id=>ITEMS.find(i=>i.id===id)||ITEMS[0];
+const plain=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ʿ/g,'').replace(/ʾ/g,"'").replace(/[‘’]/g,"'");
+const dk=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const T=id=>byId(id).target;
+function vib(p){try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}}
+if(!ITEMS.some(i=>i.id===S.cur))S.cur=ITEMS[0].id;
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* levels */
+const TITLES=['Seed','Sprout','Branch','Palm','Garden','Oasis','Lantern','Crescent','Star','Moon'];
+const lvlOf=xp=>Math.floor(Math.sqrt(xp/30))+1;
+const lvlBase=l=>30*(l-1)*(l-1);
+const lvlTitle=l=>TITLES[Math.min(l-1,TITLES.length-1)]+(l>TITLES.length?' '+(l-TITLES.length+1):'');
+function xpInfo(){const l=lvlOf(S.xp),a=lvlBase(l),b=lvlBase(l+1);return{l,title:lvlTitle(l),a,b,f:(S.xp-a)/(b-a),into:S.xp-a,need:b-a}}
+function paintXp(){const x=xpInfo();$('#lv').textContent='Lv '+x.l+' '+x.title;$('#xpfill').style.width=(x.f*100).toFixed(1)+'%';$('#xpn').textContent=x.into+'/'+x.need+' XP'}
+function addXp(n){const old=lvlOf(S.xp);S.xp+=n;const nw=lvlOf(S.xp);paintXp();if(nw>old){toast('Level '+nw+': '+lvlTitle(nw),'Keep going, the next level is '+(lvlBase(nw+1)-S.xp)+' XP away');chime([523,659,784,1047]);burst(null,null,60,{sp:5,up:3,life:60,g:.12,s:4})}}
+
+/* sound */
+let AC=null;
+function audioOk(){if(!S.sound)return false;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();return true}catch(e){return false}}
+function note(f,at,dur,vol,type){try{const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+at;o.type=type||'sine';o.frequency.value=f;g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+dur+.02)}catch(e){}}
+function chime(fs){if(!audioOk())return;fs.forEach((f,i)=>note(f,i*.09,.5,.04,'sine'))}
+const PENT=[0,2,4,7,9];
+let TOK=null;
+function makeTok(){
+  const sr=AC.sampleRate,n=Math.floor(sr*.9),d=new Float32Array(n),m=Math.floor(sr*.5);
+  let sd=7;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647*2-1};
+  const nz=new Float32Array(m);for(let i=0;i<m;i++)nz[i]=(rnd()+rnd()+rnd())/1.7;
+  for(let i=0;i<m;i++){
+    const t=i/sr,ph=2*Math.PI*(230*t+170*.025*(1-Math.exp(-t/.025)));
+    let a=0;for(let j=-14;j<14;j++){const q=i+j;if(q>=0&&q<m)a+=nz[q]}a/=28;
+    const w=Math.sin(ph)*Math.exp(-t/.09)+.18*Math.sin(2.4*ph)*Math.exp(-t/.04);
+    d[i]=(w+a*2*Math.exp(-t/.012)*.35)*Math.min(1,t/.003);
+  }
+  for(const [dl,g] of [[.083,.22],[.171,.12],[.287,.06]]){const k=Math.floor(dl*sr);for(let i=n-1;i>=k;i--)d[i]+=d[i-k]*g}
+  let pk=0;for(let i=0;i<n;i++)pk=Math.max(pk,Math.abs(d[i]));for(let i=0;i<n;i++)d[i]/=pk;
+  const b=AC.createBuffer(1,n,sr);b.copyToChannel(d,0);return b;
+}
+function tickSound(n){
+  if(!audioOk())return;
+  try{if(!TOK||TOK.sampleRate!==AC.sampleRate)TOK=makeTok();
+    const src=AC.createBufferSource(),g=AC.createGain();src.buffer=TOK;g.gain.value=.13;src.connect(g);g.connect(AC.destination);src.start()}catch(e){}
+}
+
+/* effects */
+const COLORS=['#ff7a3d','#ffc27a','#ffd166','#8fd3d0','#ffffff'];
+let parts=[],fxRun=false;
+function sizeFx(){const cv=$('#fx'),r=cv.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);cv.width=Math.max(2,Math.round(r.width*d));cv.height=Math.max(2,Math.round(r.height*d));cv._d=d}
+function burst(x,y,n,o){
+  if(reduce)return;o=o||{};const r=$('#v-count').getBoundingClientRect();
+  if(x==null){x=r.width/2;y=r.height*.38}
+  for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,sp=(o.sp||2)*(.35+Math.random());parts.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp-(o.up||0),life:0,max:(o.life||36)+Math.random()*18,c:COLORS[i%COLORS.length],s:(o.s||3)*(.6+Math.random()*.8),g:o.g==null?.09:o.g})}
+  if(!fxRun){fxRun=true;requestAnimationFrame(fxLoop)}
+}
+function fxLoop(){
+  const cv=$('#fx'),c=cv.getContext('2d'),d=cv._d||1;
+  c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);c.setTransform(d,0,0,d,0,0);
+  parts=parts.filter(p=>p.life<p.max);
+  for(const p of parts){p.life++;p.vy+=p.g;p.x+=p.vx;p.y+=p.vy;c.globalAlpha=Math.max(0,1-p.life/p.max);c.fillStyle=p.c;c.beginPath();c.arc(p.x,p.y,p.s,0,7);c.fill()}
+  c.globalAlpha=1;
+  if(parts.length)requestAnimationFrame(fxLoop);else{fxRun=false;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height)}
+}
+function floatText(x,y,t,big){const v=$('#v-count'),p=document.createElement('span');p.className='plus'+(big?' big':'');p.textContent=t;p.style.left=(x-14)+'px';p.style.top=(y-24)+'px';v.appendChild(p);setTimeout(()=>p.remove(),900)}
+let toastT=0;
+function toast(a,b){const t=$('#toast');t.innerHTML='<b>'+a+'</b>'+(b?'<span>'+b+'</span>':'');t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),2800)}
+
+/* beads */
+const P0=[-20,20],P1=[110,40],P2=[200,112],N=12;
+const chain=$('#chain'),NS='http://www.w3.org/2000/svg',beadEls=[];
+for(let i=0;i<N;i++){const c=document.createElementNS(NS,'circle');c.setAttribute('fill','url(#gb)');chain.appendChild(c);beadEls.push(c)}
+function bez(t){const u=1-t;return[u*u*P0[0]+2*u*t*P1[0]+t*t*P2[0],u*u*P0[1]+2*u*t*P1[1]+t*t*P2[1]]}
+function drawBeads(p){beadEls.forEach((c,i)=>{const t=(i+p)/N;if(t>=.97||t<0){c.style.display='none';return}const q=bez(t);c.style.display='';c.setAttribute('cx',q[0]);c.setAttribute('cy',q[1]);c.setAttribute('r',(5+8*t).toFixed(1))})}
+drawBeads(0);
+let anim=0;
+function advance(){
+  if(reduce){drawBeads(0);return}
+  cancelAnimationFrame(anim);const t0=performance.now();
+  (function step(now){const k=Math.min(1,(now-t0)/170);drawBeads(k);if(k<1)anim=requestAnimationFrame(step);else drawBeads(0)})(t0);
+  const a=$('#act');a.setAttribute('r',17);setTimeout(()=>a.setAttribute('r',13),120);
+}
+
+/* counter */
+function planLabel(){const p=PRAYERS.find(x=>x.id===S.plan.id);return p.name+' · '+(S.plan.i+1)+'/'+p.steps.length}
+function show(id,t){
+  S.cur=id;if(t!==undefined)S.curT=t||null;const it=byId(id);
+  $('#pill').innerHTML='<i></i>'+(S.plan?planLabel():it.cat);
+  const rows=['<p class="ar'+(it.long?' long':'')+'">'+it.ar+'</p><span class="dot"></span><p class="lat'+(it.long?' long':'')+'">'+plain(it.tr)+'</p><p class="en">'+it.en+'</p>'];
+  if(it.src)rows.push('<p class="src">'+it.src+'</p>');
+  rows.push('<p class="for">Good for: '+it.for.toLowerCase()+'</p>');
+  $('#text').innerHTML=rows.join('');
+  drawScene($('#scene'),it.scene);sizeFx();
+  $('#snd').classList.toggle('off',!S.sound);
+  paintXp();paint();paintFav();save();
+}
+function paint(pop){
+  const n=S.prog[key()]||0,tg=curTarget(),f=Math.min(1,n/tg);
+  const c=$('#cnt');c.textContent=n;$('#tgt').textContent='/ '+tg;
+  if(pop&&!reduce){c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')}
+  $('#arc').style.strokeDashoffset=(276.46*(1-f)).toFixed(2);
+  $('#arc').setAttribute('stroke',f>=1?'#ffd166':'#ff7a3d');
+  const g=$('#glow');g.setAttribute('r',(34+34*f).toFixed(1));g.style.opacity=(.4+.6*f).toFixed(2);
+}
+function tap(e){
+  if(e.target.closest('button,.sheet'))return;
+  if($('#sheet').classList.contains('on'))return;
+  const it=byId(S.cur),tg=curTarget(),n=(S.prog[key()]||0)+1;
+  S.prog[key()]=n;S.total++;
+  const day=dk();S.log[day]=S.log[day]||{};S.log[day][it.id]=(S.log[day][it.id]||0)+1;
+  advance();paint(true);vib(8);tickSound(n);
+  const v=$('#v-count'),r=v.getBoundingClientRect(),px=(e.clientX||r.left+r.width/2)-r.left,py=(e.clientY||r.top+r.height/2)-r.top;
+  floatText(px,py,'+1');
+  const a=$('#act').getBoundingClientRect();
+  const ax=a.left-r.left+a.width/2,ay=a.top-r.top+a.height/2;
+  burst(ax,ay,8,{sp:2.6,up:1,life:26,s:2.6});
+  const milestone=n%10===0&&n<tg;
+  if(milestone){burst(ax,ay,26,{sp:4,up:2,life:40,s:3.2});floatText(r.width/2,r.height*.45,n+' in a row',true);vib(20)}
+  else if(n===Math.ceil(tg/2)&&tg>=10){toast('Halfway there',n+' of '+tg)}
+  addXp(1);
+  if(S.total===1||S.total===100||S.total===1000)checkBadges();
+  save();
+  if(n===tg)complete(it,tg);
+}
+function complete(it,tg){
+  vib([30,40,30]);
+  const bonus=S.plan?3:10;S.rounds++;S.comp[it.id]=(S.comp[it.id]||0)+1;
+  const before=xpInfo();addXp(bonus);const after=xpInfo();
+  burst(null,null,110,{sp:7,up:4,life:75,g:.16,s:4.2});
+  chime([523,659,784,1047]);
+  const newB=checkBadges();
+  let allNow=false;const l=S.log[dk()]||{};awardFreeze();
+  if(GOALS.includes(it.id)&&GOALS.every(g=>(l[g]||0)>=T(g))){allNow=true;chime([523,659,784,1047,1319])}
+  save();
+  const sh=$('#sheet');sh.className='sheet done';
+  sh.innerHTML='<h3>'+(allNow?'All 6 daily goals done':'Round complete')+'</h3><p>'+plain(it.tr).split(',')[0].split('.')[0]+' x'+tg+'. +'+bonus+' bonus XP.'+(newB.length?' New badge: '+newB.join(', ')+'.':'')+'</p><div class="lvrow"><span>Lv '+after.l+' '+after.title+'</span><div class="xpbar"><i id="sx" style="width:'+(before.l===after.l?before.f*100:0)+'%"></i></div><span>'+after.into+'/'+after.need+'</span></div><div class="row"><button class="btn" id="s-again">Repeat</button><button class="btn" id="s-keep">Keep counting</button><button class="btn main" id="s-next">Next</button></div>';
+  sh.classList.add('on');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{const b=$('#sx');if(b)b.style.width=(after.f*100)+'%'}));
+  $('#s-again').onclick=()=>{S.prog[key()]=0;sh.classList.remove('on');paint();save()};
+  $('#s-keep').onclick=()=>sh.classList.remove('on');
+  $('#s-next').onclick=()=>{S.prog[key()]=0;sh.classList.remove('on');step(1)};
+  if(S.plan){const pp=PRAYERS.find(x=>x.id===S.plan.id);$('#s-next').textContent=S.plan.i>=pp.steps.length-1?'Finish':'Next step'}
+}
+function openInfo(){
+  const it=byId(S.cur),sh=$('#sheet');sh.className='sheet';
+  sh.innerHTML='<h3>'+it.name+'</h3><p style="margin-bottom:0">'+it.en+'</p><div class="k">Good for</div><p class="v">'+it.for+'</p><div class="k">What it is</div><p class="v">'+it.why+'</p><div class="k">When to say it</div><p class="v">'+it.when+'</p>'+(it.src?'<div class="k">Source</div><p class="v">'+it.src+'</p>':'')+'<div class="row"><button class="btn" id="i-reset">Reset count</button>'+(S.plan?'<button class="btn" id="i-leave">Leave plan</button>':'')+'<button class="btn main" id="i-close">Close</button></div>';
+  sh.classList.add('on');
+  $('#i-close').onclick=()=>sh.classList.remove('on');
+  if($('#i-leave'))$('#i-leave').onclick=()=>{S.plan=null;S.curT=null;sh.classList.remove('on');show(S.cur,0)};
+  $('#i-reset').onclick=()=>{S.prog[key()]=0;sh.classList.remove('on');paint();save()};
+}
+function step(d){if(S.plan){planGo(S.plan.i+d);return}const i=ITEMS.findIndex(x=>x.id===S.cur);show(ITEMS[(i+d+ITEMS.length)%ITEMS.length].id,0)}
+function planGo(i){
+  const p=PRAYERS.find(x=>x.id===S.plan.id);
+  if(i<0)return;
+  if(i>=p.steps.length){finishPlan(p);return}
+  S.plan.i=i;const s=p.steps[i],it=byId(s.id);
+  $('#sheet').classList.remove('on');
+  show(s.id,s.t&&s.t!==it.target?s.t:0);
+}
+function startPlan(pid){S.plan={id:pid,i:0};tab('count');planGo(0)}
+function finishPlan(p){
+  const d=dk();S.pray[d]=S.pray[d]||{};S.pray[d][p.id]=true;S.plan=null;S.curT=null;
+  addXp(20);burst(null,null,120,{sp:7,up:4,life:75,g:.16,s:4.2});chime([523,659,784,1047,1319]);
+  const nb=checkBadges();save();
+  const sh=$('#sheet');sh.className='sheet done';
+  sh.innerHTML='<h3>'+p.name+' dhikr complete</h3><p>+20 XP.'+(nb.length?' New badge: '+nb.join(', ')+'.':' May Allah accept it.')+'</p><div class="row"><button class="btn main" id="p-done">Back to prayers</button></div>';
+  sh.classList.add('on');$('#p-done').onclick=()=>{sh.classList.remove('on');tab('pray')};
+}
+function renderPray(){
+  const d=S.pray[dk()]||{};
+  $('#plist').innerHTML=PRAYERS.map(p=>{const tt=s=>s.t||byId(s.id).target;const beads=p.steps.reduce((a,s)=>a+tt(s),0);return '<div class="pcard'+(d[p.id]?' done':'')+'"><div class="ph"><b>'+p.name+'</b><span>'+(d[p.id]?'Done today':p.steps.length+' steps, '+beads+' beads')+'</span></div><p class="psub">'+p.sub+'</p><div class="steps">'+p.steps.map(s=>'<span>'+byId(s.id).name+(tt(s)>1?' x'+tt(s):'')+'</span>').join('')+'</div><p class="pnote">'+p.note+'</p><button class="btn main" data-p="'+p.id+'">'+(d[p.id]?'Do it again':'Start '+p.name)+'</button></div>'}).join('');
+}
+$('#v-count').addEventListener('click',tap);
+$('#prev').onclick=()=>{$('#sheet').classList.remove('on');step(-1)};
+$('#next').onclick=()=>{$('#sheet').classList.remove('on');step(1)};
+$('#info').onclick=openInfo;
+$('#snd').onclick=()=>{S.sound=!S.sound;$('#snd').classList.toggle('off',!S.sound);if(S.sound)chime([660]);save()};
+
+/* library */
+let cat='All',query='';
+function heart(on){return '<svg width="20" height="20" viewBox="0 0 24 24" fill="'+(on?'currentColor':'none')+'" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.7-9.4-9.3A5.2 5.2 0 0112 6.4a5.2 5.2 0 019.4 4.8c-1.9 4.6-9.4 9.3-9.4 9.3z"/></svg>'}
+function paintFav(){const b=$('#fav');if(!b)return;const on=!!S.fav[S.cur];b.classList.toggle('on',on);b.innerHTML=heart(on)}
+function card(i){return '<div class="item" role="button" tabindex="0" data-id="'+i.id+'"><div class="meta"><span>'+i.cat+'</span><span class="mr"><button class="heart'+(S.fav[i.id]?' on':'')+'" data-fav="'+i.id+'" aria-label="Favorite">'+heart(!!S.fav[i.id])+'</button><em>x'+i.target+'</em></span></div><div class="a">'+i.ar+'</div><div class="l">'+i.name+'</div><div class="e">'+i.en+'</div><div class="f"><b>Good for:</b> '+i.for+'.<br>'+i.why+'<br><b>When:</b> '+i.when+'</div></div>'}
+function renderLib(){
+  $('#chips').innerHTML=['All','Favorites','Dhikr','Istighfar','Quran','Dua'].map(c=>'<button class="chip'+(c===cat?' on':'')+'" data-c="'+c+'">'+c+'</button>').join('');
+  const q=query.trim().toLowerCase();
+  const rows=ITEMS.filter(i=>(cat==='All'||(cat==='Favorites'?S.fav[i.id]:i.cat===cat))&&(!q||(i.name+' '+plain(i.tr)+' '+i.en+' '+i.for+' '+i.why+' '+i.when).toLowerCase().includes(q)||i.ar.includes(q)));
+  $('#list').innerHTML=rows.length?rows.map(card).join(''):'<p class="empty">'+(cat==='Favorites'&&!q?'No favorites yet. Tap the heart on any dua.':'Nothing matches. Try a shorter word.')+'</p>';
+}
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){cat=b.dataset.c;renderLib()}});
+$('#q').addEventListener('input',e=>{query=e.target.value;renderLib()});
+function toggleFav(id){if(S.fav[id])delete S.fav[id];else S.fav[id]=true;save();paintFav()}
+function refreshLists(){if($('#v-lib').classList.contains('on'))renderLib();if($('#v-find').classList.contains('on'))renderFind()}
+document.addEventListener('click',e=>{
+  const fb=e.target.closest('[data-fav]');
+  if(fb){toggleFav(fb.dataset.fav);refreshLists();return}
+  const it=e.target.closest('.item');
+  if(it){S.plan=null;tab('count');show(it.dataset.id,0)}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('item'))e.target.click()});
+$('#fav').onclick=e=>{e.stopPropagation();toggleFav(S.cur)};
+
+/* find */
+let seg='feel',sel=null;
+function renderFind(){
+  document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('on',b.dataset.s===seg));
+  const list=seg==='feel'?FEELS:SITS,body=$('#findbody');
+  if(sel!==null&&list[sel]){
+    const t=list[sel];
+    body.innerHTML='<button class="back" id="fback">Back</button><h2 class="ft">'+t.n+'</h2>'+(t.support?'<div class="help"><b>You do not have to carry this alone.</b><br>If you are thinking about ending your life or hurting yourself, please reach out now. In the Netherlands you can call 113 Zelfmoordpreventie on 0800-0113 (free, 24 hours a day) or chat at 113.nl. Elsewhere, call your local emergency number or crisis line. A dua can sit alongside real help. It does not replace it.</div>':'')+'<div class="list">'+t.items.map(id=>card(byId(id))).join('')+'</div>';
+    return;
+  }
+  body.innerHTML='<div class="tiles">'+list.map((t,i)=>seg==='feel'?'<button class="tile f" data-t="'+i+'" style="--h:'+t.h+'">'+t.n+'</button>':'<button class="tile" data-t="'+i+'"><canvas data-sc="'+t.scene+'"></canvas><span>'+t.n+'</span></button>').join('')+'</div>';
+  if(seg==='sit')body.querySelectorAll('canvas').forEach(c=>drawScene(c,c.dataset.sc));
+}
+$('#findbody').addEventListener('click',e=>{
+  const t=e.target.closest('.tile');if(t){sel=+t.dataset.t;renderFind();$('#v-find .page').scrollTop=0;return}
+  if(e.target.closest('#fback')){sel=null;renderFind()}
+});
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){seg=b.dataset.s;sel=null;renderFind()}});
+
+/* progress and badges */
+function dayDone(k){const l=S.log[k]||{};return !!S.frozen[k]||GOALS.some(id=>(l[id]||0)>=T(id))}
+function ymd(off){const d=new Date();d.setDate(d.getDate()-off);return dk(d)}
+function autoFreeze(){const y=ymd(1);if(dayDone(y))return;let n=0;const d=new Date();d.setDate(d.getDate()-2);while(dayDone(dk(d))){n++;d.setDate(d.getDate()-1)}if(n>=2&&S.freezes>0){S.frozen[y]=true;S.freezes--;save()}}
+function awardFreeze(){const st=streak(),k=Math.floor(st/7);if(k<1){S.awarded=0;return}if(k>S.awarded){S.awarded=k;if(S.freezes<3){S.freezes++;toast('Freeze day earned','Your '+st+'-day streak earned a freeze day')}}}
+function scoreInfo(){const keys=Object.keys(S.log).sort(),first=keys.length?keys[0]:dk();const days=Math.min(30,Math.max(1,Math.round((new Date(dk())-new Date(first))/864e5)+1));let done=0;for(let i=0;i<days;i++)if(dayDone(ymd(i)))done++;let rec=0;for(let i=0;i<7;i++)if(dayDone(ymd(i)))rec++;const cons=done/days,r=rec/7,tot=Math.min(1,S.total/5000);return{score:Math.round(1000*(cons*.4+r*.3+tot*.3)),cons,rec:r,tot}}
+function dayFull(k){const l=S.log[k]||{};return GOALS.every(id=>(l[id]||0)>=T(id))}
+function streak(){const d=new Date();let n=0;if(!dayDone(dk(d)))d.setDate(d.getDate()-1);while(dayDone(dk(d))){n++;d.setDate(d.getDate()-1)}return n}
+function bestStreak(){let best=0,run=0;const d=new Date();d.setDate(d.getDate()-400);for(let i=0;i<=400;i++){if(dayDone(dk(d))){run++;best=Math.max(best,run)}else run=0;d.setDate(d.getDate()+1)}return best}
+const BADGES=[
+ {id:'first',n:'First bead',d:'Count your first dhikr',t:()=>S.total>=1},
+ {id:'h100',n:'100 beads',d:'Count 100 in total',t:()=>S.total>=100},
+ {id:'k1',n:'1,000 beads',d:'Count 1,000 in total',t:()=>S.total>=1000},
+ {id:'round',n:'First round',d:'Finish a full round',t:()=>S.rounds>=1},
+ {id:'r10',n:'10 rounds',d:'Finish 10 rounds',t:()=>S.rounds>=10},
+ {id:'s3',n:'3-day streak',d:'Reach a goal 3 days in a row',t:()=>bestStreak()>=3},
+ {id:'s7',n:'7-day streak',d:'Reach a goal 7 days in a row',t:()=>bestStreak()>=7},
+ {id:'full',n:'Full day',d:'Finish all 6 daily goals in one day',t:()=>Object.keys(S.log).some(dayFull)},
+ {id:'explorer',n:'Explorer',d:'Count 10 different dhikr or duas',t:()=>new Set(Object.values(S.log).flatMap(o=>Object.keys(o))).size>=10},
+ {id:'sayyid',n:'Master of istighfar',d:'Finish Sayyid al-Istighfar',t:()=>(S.comp.sayyid||0)>=1},
+ {id:'pray1',n:'First prayer dhikr',d:'Finish the dhikr plan for one prayer',t:()=>Object.keys(S.pray).length>=1},
+ {id:'pray5',n:'All 5 prayers',d:'Finish the dhikr plan for all 5 prayers in a day',t:()=>Object.values(S.pray).some(o=>PRAYERS.every(p=>o[p.id]))}
+];
+function checkBadges(){const got=[];BADGES.forEach(b=>{if(!S.badges[b.id]&&b.t()){S.badges[b.id]=dk();got.push(b.n)}});if(got.length&&!$('#sheet').classList.contains('on'))toast('Badge unlocked',got.join(', '));return got}
+
+/* today */
+function renderToday(){
+  const now=new Date(),l=S.log[dk()]||{},x=xpInfo();
+  $('#dateline').textContent=now.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long'});
+  const sc=scoreInfo(),pc=v=>Math.round(v*100);
+  $('#score').innerHTML='<div class="t"><b>'+sc.score+'</b><span>Dhikr score</span></div><div class="sb"><span>Consistency</span><div class="bar"><i style="width:'+pc(sc.cons)+'%"></i></div><em>'+pc(sc.cons)+'%</em></div><div class="sb"><span>Recent</span><div class="bar"><i style="width:'+pc(sc.rec)+'%"></i></div><em>'+pc(sc.rec)+'%</em></div><div class="sb"><span>Total</span><div class="bar"><i style="width:'+pc(sc.tot)+'%"></i></div><em>'+pc(sc.tot)+'%</em></div>';
+  const snow='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M4 7l16 10M20 7L4 17"/></svg>';
+  $('#strk').innerHTML='<span>Best streak: <b>'+bestStreak()+'</b> days</span><span class="fz">'+snow+' Freeze days: <b>'+S.freezes+'</b></span>';
+  const pd=S.pray[dk()]||{};$('#prayrow').innerHTML=PRAYERS.map(p=>'<span class="pp'+(pd[p.id]?' done':'')+'">'+p.name+'</span>').join('');
+  $('#lvcard').innerHTML='<div class="t"><b>Level '+x.l+' '+x.title+'</b><span>'+S.xp+' XP</span></div><div class="xpbar"><i style="width:'+(x.f*100).toFixed(1)+'%"></i></div><small>'+(x.need-x.into)+' XP to level '+(x.l+1)+'. Every bead is 1 XP, every finished round is 10 more.</small>';
+  const taps=Object.values(l).reduce((a,b)=>a+b,0),done=GOALS.filter(id=>(l[id]||0)>=T(id)).length;
+  $('#stats').innerHTML='<div class="stat"><b>'+taps+'</b><span>counted today</span></div><div class="stat"><b>'+done+'/'+GOALS.length+'</b><span>goals done</span></div><div class="stat"><b>'+streak()+'</b><span>day streak</span></div>';
+  $('#goals').innerHTML=GOALS.map(id=>{const it=byId(id),n=l[id]||0,f=Math.min(100,Math.round(n/it.target*100));return '<button class="goal'+(n>=it.target?' done':'')+'" data-id="'+id+'"><span class="n">'+it.name+' <span style="color:var(--muted);font-weight:400">x'+it.target+'</span></span><span class="c">'+(n>=it.target?'Done':Math.min(n,it.target)+'/'+it.target)+'</span><span class="bar"><i style="width:'+f+'%"></i></span></button>'}).join('');
+  $('#badges').innerHTML=BADGES.map(b=>{const g=S.badges[b.id];return '<div class="badge '+(g?'got':'lock')+'">'+(g?'<em>Unlocked</em>':'<em style="color:var(--muted)">Locked</em>')+'<b>'+b.n+'</b><span>'+b.d+'</span></div>'}).join('');
+  const days=[];for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const v=Object.values(S.log[dk(d)]||{}).reduce((a,b)=>a+b,0);days.push({v,w:d.toLocaleDateString(undefined,{weekday:'narrow'})})}
+  const mx=Math.max(1,...days.map(d=>d.v));
+  $('#week').innerHTML=days.map(d=>'<div class="'+(d.v?'':'z')+'"><span>'+(d.v||'')+'</span><i style="height:'+Math.max(3,Math.round(d.v/mx*56))+'px"></i><span>'+d.w+'</span></div>').join('');
+}
+$('#goals').addEventListener('click',e=>{const b=e.target.closest('.goal');if(b){S.plan=null;tab('count');show(b.dataset.id,0)}});
+$('#plist').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)startPlan(b.dataset.p)});
+
+/* tabs */
+function tab(n){
+  const m={count:'#v-count',pray:'#v-pray',find:'#v-find',lib:'#v-lib',today:'#v-today'};
+  Object.keys(m).forEach(k=>{$(m[k]).classList.toggle('on',k===n);$('#t-'+k).classList.toggle('on',k===n)});
+  if(n==='count')show(S.cur);if(n==='lib')renderLib();if(n==='pray')renderPray();if(n==='find')renderFind();if(n==='today')renderToday();
+}
+['count','pray','find','lib','today'].forEach(k=>$('#t-'+k).onclick=()=>tab(k));
+window.addEventListener('resize',()=>{if($('#v-count').classList.contains('on')){drawScene($('#scene'),byId(S.cur).scene);sizeFx()}});
+autoFreeze();
+show(S.cur);
+</script>
+</body>
+</html>
