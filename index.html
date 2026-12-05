@@ -192,6 +192,7 @@ nav button{flex:1;background:none;border:0;padding:10px 0 9px;display:flex;flex-
 nav button.on{color:var(--orange)}
 @media (prefers-reduced-motion:reduce){.plus,.sheet.on,.ringnum b.pop{animation:none}.toast,#arc,.xpbar i{transition:none}}
 </style>
+<script data-goatcounter="https://aymannbn.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div id="app">
@@ -730,7 +731,7 @@ function paint(pop){
   $('#arc').setAttribute('stroke',f>=1?'#ffd166':'#ff7a3d');
   const g=$('#glow');g.setAttribute('r',(34+34*f).toFixed(1));g.style.opacity=(.4+.6*f).toFixed(2);
 }
-function tap(e){
+function tap(e){if(!window._st){window._st=1;try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'started-counting',title:'Started counting',event:true})}catch(e){}}
   if(e.target.closest('button,.sheet'))return;
   if($('#sheet').classList.contains('on'))return;
   const it=byId(S.cur),tg=curTarget(),n=(S.prog[key()]||0)+1;
